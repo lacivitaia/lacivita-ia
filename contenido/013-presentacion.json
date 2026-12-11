@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T11:12:47.894Z",
   "formato": "post",
   "tema": "ia",
@@ -30,5 +30,9 @@
       "texto": "Every example with an output was executed before posting.\n\nFound a mistake? Tell me in the comments."
     }
   ],
-  "texto": "Bugs that look impossible, explained with short examples you can run.\n\nPython, Java, C/C++, SQL, machine learning, LLMs, RAG and AI agents.\n\nWhat do you want to see first?\n\n#programming #python #artificialintelligence #datascience #coding"
+  "texto": "Bugs that look impossible, explained with short examples you can run.\n\nPython, Java, C/C++, SQL, machine learning, LLMs, RAG and AI agents.\n\nWhat do you want to see first?\n\n#programming #python #artificialintelligence #datascience #coding",
+  "publicado": "2026-12-11T11:14:52.913Z",
+  "ids": [
+    "18135801808758987"
+  ]
 }
