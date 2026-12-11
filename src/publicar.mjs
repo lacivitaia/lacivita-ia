@@ -1,7 +1,7 @@
 // Publica lo que esté "aprobado" y cuya fecha "publicar" ya pasó.
 //   npm run publicar -- --prueba     muestra qué haría, sin llamar a Instagram
 //   npm run publicar -- --archivos   lista los archivos que hacen falta ahora
-//   PROBAR=048                       solo comprueba que los archivos de esa pieza se puedan descargar; no publica
+//   PROBAR=048                       comprueba que esa pieza se pueda descargar y que Instagram la acepte; no publica
 // Variables: IG_TOKEN, MEDIA_URL (base pública donde están los archivos de salida/)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { leerPiezas, archivos } from './piezas.mjs';
@@ -28,7 +28,7 @@ if (prueba) { for (const p of listas) console.log('Publicaría', p.id, archivos(
 if (probar) {
   let mal = 0;
   for (const a of listas.flatMap(archivos)) { const r = await fetch(`${BASE}/${a}`); console.log(r.status, r.headers.get('content-type'), (await r.arrayBuffer()).byteLength, a); if (!r.ok) mal = 1; }
-  process.exit(mal);
+  if (mal || !TOKEN) process.exit(mal);
 }
 if (!TOKEN || !BASE) { console.error('Faltan IG_TOKEN o MEDIA_URL'); process.exit(1); }
 
@@ -70,6 +70,7 @@ for (const p of listas) {
       const hijos = []; for (const image_url of urls) hijos.push(await crear({ image_url, is_carousel_item: 'true' }));
       contenedores.push(await crear({ media_type: 'CAROUSEL', children: hijos.join(','), caption }));
     }
+    if (probar) { console.log('Instagram aceptó', p.id, '(no se publicó)'); continue; }
     // Se marca antes de publicar: si se corta acá, no se vuelve a publicar solo.
     guardar(p, { estado: 'publicando', publicado: new Date().toISOString() });
     const ids = [];
