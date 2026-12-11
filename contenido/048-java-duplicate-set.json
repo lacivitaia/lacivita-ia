@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicando",
   "publicar": "2026-12-11T22:00:00.000Z",
   "formato": "post",
   "tema": "java",
@@ -30,5 +30,6 @@
       "texto": "Write `equals` and `hashCode` together, using the same fields.\n\nWith only one of them, a `HashSet` can still keep duplicates."
     }
   ],
-  "texto": "A Java HashSet can hold the same user twice if your class doesn't say what \"equal\" means.\n\nHashSet uses hashCode and equals to find duplicates. A normal class inherits both from Object, where every object is only equal to itself.\n\nA record generates them from its fields.\n\nSave it for the next time a Set has \"duplicates\".\n\n#java #javaprogramming #javadeveloper #datastructures #backenddevelopment"
+  "texto": "A Java HashSet can hold the same user twice if your class doesn't say what \"equal\" means.\n\nHashSet uses hashCode and equals to find duplicates. A normal class inherits both from Object, where every object is only equal to itself.\n\nA record generates them from its fields.\n\nSave it for the next time a Set has \"duplicates\".\n\n#java #javaprogramming #javadeveloper #datastructures #backenddevelopment",
+  "publicado": "2026-12-11T22:46:02.350Z"
 }
