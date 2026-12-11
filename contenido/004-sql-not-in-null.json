@@ -1,0 +1,31 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Un solo NULL te vacía la consulta"
+    },
+    {
+      "titulo": "Clientes sin pedidos",
+      "previo": "CREATE TABLE clientes(id INT, nombre TEXT); INSERT INTO clientes VALUES (1,'Ana'),(2,'Beto'),(3,'Caro'); CREATE TABLE pedidos(cliente_id INT); INSERT INTO pedidos VALUES (1),(NULL);",
+      "codigo": "SELECT nombre FROM clientes\nWHERE id NOT IN (\n  SELECT cliente_id FROM pedidos\n);",
+      "salida": "(0 filas)",
+      "texto": "Hay 3 clientes y solo Ana compró. Deberían salir Beto y Caro."
+    },
+    {
+      "titulo": "Hay un pedido con cliente NULL",
+      "texto": "Para SQL, comparar contra `NULL` no da verdadero ni falso: da desconocido.\n\nEntonces `2 NOT IN (1, NULL)` tampoco es verdadero, y la fila se descarta."
+    },
+    {
+      "titulo": "Usá NOT EXISTS",
+      "previo": "CREATE TABLE clientes(id INT, nombre TEXT); INSERT INTO clientes VALUES (1,'Ana'),(2,'Beto'),(3,'Caro'); CREATE TABLE pedidos(cliente_id INT); INSERT INTO pedidos VALUES (1),(NULL);",
+      "codigo": "SELECT nombre FROM clientes c\nWHERE NOT EXISTS (\n  SELECT 1 FROM pedidos p\n  WHERE p.cliente_id = c.id\n);",
+      "salida": "Beto\nCaro"
+    }
+  ],
+  "texto": "NOT IN con una subconsulta que devuelve algún NULL da cero filas, sin ningún error. NOT EXISTS no tiene ese problema.\n\nSi tu reporte salió vacío, revisá esto primero.\n\n#sql #data #datascience #analisisdedatos #basesdedatos"
+}

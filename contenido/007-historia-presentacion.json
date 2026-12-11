@@ -1,0 +1,13 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "tema": "ia",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Código, datos e IA en español",
+      "texto": "Python, Java, C/C++, machine learning y LLMs. Ejemplos cortos, con el código ejecutado antes de publicarse."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "tema": "ml",
+  "laminas": [
+    {
+      "titulo": "99% de accuracy. ¿Es un buen modelo?",
+      "texto": "Detecta fraude. El 1% de las operaciones es fraude.",
+      "opciones": [
+        "Sí, 99% es excelente",
+        "No alcanza para saberlo"
+      ]
+    },
+    {
+      "titulo": "B. No alcanza para saberlo",
+      "texto": "Un modelo que siempre responde \"no es fraude\" también acierta el 99%.\n\nY no detecta ninguno. Con clases desbalanceadas, mirá precision y recall."
+    }
+  ]
+}

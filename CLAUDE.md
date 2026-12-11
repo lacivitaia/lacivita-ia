@@ -1,0 +1,15 @@
+# Contenido para @lacivita.ia
+
+Leé `README.md` y dos o tres archivos de `contenido/` antes de crear piezas nuevas.
+
+- Una pieza = un JSON `contenido/NNN-tema-idea.json`, con número correlativo, `"estado": "borrador"` y `"publicar": null`.
+- Nunca apruebes ni publiques: eso lo decide la persona.
+- `formato`: `post` (carrusel, hasta 20 láminas; mejor 4 a 6), `historia` o `reel` (usa `escenas` con `segundos`; 15 a 30 s en total).
+- `tema`: python, java, cpp, ml, llm, ia, data. `lenguaje`: python, java, cpp, sql.
+- Campos de lámina: `tipo: "portada"`, `titulo`, `texto`, `codigo`, `salida`, `previo` (código oculto que corre antes), `filas` (barras, `valor` de 0 a 1), `opciones`.
+- Código de hasta 48 caracteres por línea. Java y C++ corren dentro de `main`.
+- Todo `codigo` lleva su `salida` real. `npm run verificar` tiene que pasar, y después `npm run generar`.
+- Mirá las imágenes generadas antes de dar algo por terminado.
+- Español rioplatense, una idea por pieza, título que plantee algo concreto. Sin emojis, sin exageraciones, sin "¿sabías que?".
+- No inventes datos, noticias, benchmarks ni fuentes. Si una afirmación no se puede ejecutar o comprobar en documentación oficial, no va. Los ejemplos con números inventados se aclaran como ejemplo.
+- No repitas ideas ya publicadas.

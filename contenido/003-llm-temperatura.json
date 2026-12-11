@@ -1,0 +1,84 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "llm",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Qué cambia la temperatura de un LLM"
+    },
+    {
+      "titulo": "El modelo puntúa cada opción",
+      "texto": "Para seguir \"El cielo está…\" le asigna un puntaje a cada token posible.\n\nDespués convierte esos puntajes en probabilidades y sortea uno."
+    },
+    {
+      "titulo": "Temperatura 1",
+      "filas": [
+        {
+          "nombre": "azul",
+          "valor": 0.665,
+          "texto": "66,5%"
+        },
+        {
+          "nombre": "gris",
+          "valor": 0.245,
+          "texto": "24,5%"
+        },
+        {
+          "nombre": "verde",
+          "valor": 0.09,
+          "texto": "9,0%"
+        }
+      ],
+      "texto": "Las probabilidades salen tal cual de los puntajes. Ejemplo con puntajes 3, 2 y 1."
+    },
+    {
+      "titulo": "Temperatura 0,2",
+      "filas": [
+        {
+          "nombre": "azul",
+          "valor": 0.993,
+          "texto": "99,3%"
+        },
+        {
+          "nombre": "gris",
+          "valor": 0.007,
+          "texto": "0,7%"
+        },
+        {
+          "nombre": "verde",
+          "valor": 0.00005,
+          "texto": "0,0%"
+        }
+      ],
+      "texto": "Gana casi siempre el favorito. Sirve para extraer datos o clasificar."
+    },
+    {
+      "titulo": "Temperatura 2",
+      "filas": [
+        {
+          "nombre": "azul",
+          "valor": 0.506,
+          "texto": "50,6%"
+        },
+        {
+          "nombre": "gris",
+          "valor": 0.307,
+          "texto": "30,7%"
+        },
+        {
+          "nombre": "verde",
+          "valor": 0.186,
+          "texto": "18,6%"
+        }
+      ],
+      "texto": "Se reparte más. Hay variedad, y también más respuestas raras."
+    },
+    {
+      "titulo": "Bajarla no lo hace más veraz",
+      "texto": "Solo lo hace más predecible.\n\nSi el token favorito es incorrecto, con temperatura baja lo vas a ver siempre."
+    }
+  ],
+  "texto": "La temperatura divide los puntajes del modelo antes de convertirlos en probabilidades. Baja: casi siempre gana el favorito. Alta: se reparte entre más opciones.\n\nLo que no hace es volver más verdadera la respuesta.\n\nLos números son un ejemplo simplificado con tres tokens y puntajes 3, 2 y 1.\n\n#llm #inteligenciaartificial #ia #machinelearning #datascience"
+}

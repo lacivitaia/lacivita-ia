@@ -1,0 +1,33 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "En C++, -1 puede ser mayor que 3"
+    },
+    {
+      "titulo": "La comparación que falla",
+      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < v.size())\n    cout << \"menor\";\nelse\n    cout << \"mayor o igual\";",
+      "salida": "mayor o igual"
+    },
+    {
+      "titulo": "size() no tiene signo",
+      "texto": "Al comparar un `int` con un `size_t`, C++ convierte el `int` a sin signo.\n\nEn 64 bits, -1 pasa a ser 18446744073709551615."
+    },
+    {
+      "titulo": "Desde C++20: ssize()",
+      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < ssize(v))\n    cout << \"menor\";",
+      "salida": "menor",
+      "texto": "`std::ssize` devuelve el tamaño con signo."
+    },
+    {
+      "titulo": "Que te avise el compilador",
+      "texto": "Compilá con `-Wall -Wextra`.\n\nGCC marca esta comparación con el aviso `-Wsign-compare`."
+    }
+  ],
+  "texto": "Comparar un int con v.size() mezcla un número con signo y uno sin signo. C++ convierte el -1 a sin signo y termina siendo enorme.\n\nDos formas de evitarlo: std::ssize (C++20) y compilar siempre con -Wall -Wextra.\n\nGuardalo para cuando un if no tenga sentido.\n\n#cpp #cplusplus #programacion #clang #coding"
+}

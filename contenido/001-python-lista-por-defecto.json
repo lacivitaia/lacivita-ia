@@ -1,0 +1,33 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Tu función recuerda cosas que no debería"
+    },
+    {
+      "titulo": "¿Qué imprime?",
+      "codigo": "def agregar(x, lista=[]):\n    lista.append(x)\n    return lista\n\nprint(agregar(1))\nprint(agregar(2))",
+      "salida": "[1]\n[1, 2]",
+      "texto": "La segunda llamada no empieza con una lista vacía."
+    },
+    {
+      "titulo": "El valor por defecto se crea una sola vez",
+      "texto": "Python evalúa `lista=[]` cuando define la función, no en cada llamada.\n\nTodas las llamadas que no pasan una lista comparten la misma."
+    },
+    {
+      "titulo": "La solución: None",
+      "codigo": "def agregar(x, lista=None):\n    if lista is None:\n        lista = []\n    lista.append(x)\n    return lista\n\nprint(agregar(1))\nprint(agregar(2))",
+      "salida": "[1]\n[2]"
+    },
+    {
+      "titulo": "Pasa con todo lo mutable",
+      "texto": "Listas, diccionarios, sets y objetos propios.\n\nNúmeros, strings y `None` son seguros porque no se pueden modificar."
+    }
+  ],
+  "texto": "En Python, los valores por defecto se evalúan una sola vez: cuando se define la función. Si ese valor es una lista o un diccionario, todas las llamadas comparten el mismo objeto.\n\nLa solución es usar None y crear la lista adentro.\n\n¿Te pasó alguna vez? Contame en los comentarios.\n\n#python #programacion #desarrollo #aprenderaprogramar #coding"
+}
