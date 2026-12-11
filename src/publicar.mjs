@@ -8,7 +8,7 @@ if (existsSync('.env')) process.loadEnvFile('.env');
 const prueba = process.argv.includes('--prueba');
 const API = process.env.IG_API || 'https://graph.facebook.com/v27.0', TOKEN = process.env.IG_TOKEN, BASE = process.env.MEDIA_URL?.replace(/\/$/, '');
 const CUENTA = 'lacivita.ia';
-const PAUSA = Number(process.env.IG_PAUSA_MS || 15000), MAX_POR_VEZ = 2;
+const PAUSA = Number(process.env.IG_PAUSA_MS || 15000), MAX_POR_VEZ = Number(process.env.IG_MAX || 2);
 const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 const todas = leerPiezas();

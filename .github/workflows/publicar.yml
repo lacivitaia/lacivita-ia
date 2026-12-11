@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+    inputs:
+      max:
+        description: Cuántas piezas publicar como máximo
+        default: '2'
 permissions:
   contents: write
 concurrency: publicar
@@ -16,6 +20,7 @@ jobs:
         with: { node-version: 24 }
       - run: node src/publicar.mjs
         env:
+          IG_MAX: ${{ inputs.max || '2' }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MEDIA_URL: https://cdn.jsdelivr.net/gh/${{ github.repository }}@${{ github.sha }}
       - name: Guardar qué se publicó
