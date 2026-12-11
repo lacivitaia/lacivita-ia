@@ -8,9 +8,9 @@
 
 **Biografía** (máximo 150 caracteres):
 
-    Errores de código explicados con ejemplos que podés correr
-    Python, Java, C/C++, SQL, ML y LLMs
-    Contenido hecho con IA
+    Java | Python | C/C++
+    LLMs | ML | IA
+    Data
 
 **Categoría:** Educación · **Tipo de cuenta:** Creador o Empresa
 
