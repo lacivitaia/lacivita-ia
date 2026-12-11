@@ -27,7 +27,7 @@
     },
     {
       "titulo": "Todo se puede correr",
-      "texto": "Los ejemplos con resultado se ejecutan antes de publicarse.\n\nEl contenido se hace con IA. Si encontrás un error, avisame en los comentarios."
+      "texto": "Los ejemplos con resultado se ejecutan antes de publicarse.\n\nSi encontrás un error, avisame en los comentarios."
     }
   ],
   "texto": "Acá vas a encontrar errores de código que parecen imposibles, explicados con ejemplos cortos que podés correr.\n\nPython, Java, C/C++, SQL, machine learning y LLMs, en español.\n\n¿Qué tema querés ver primero?\n\n#programacion #python #inteligenciaartificial #datascience #coding"

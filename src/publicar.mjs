@@ -49,14 +49,14 @@ for (const p of listas) {
   try {
     const urls = archivos(p).map(a => `${BASE}/${a}`), crear = async d => esperar((await api('POST', `${yo.id}/media`, d)).id);
     for (const u of urls) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`No se puede abrir ${u} (${r.status})`); }
-    const ia = { is_ai_generated: 'true' }, caption = p.texto || '';
+    const caption = p.texto || '';
     const contenedores = [];
-    if (p.formato === 'reel') contenedores.push(await crear({ media_type: 'REELS', video_url: urls[0], caption, share_to_feed: 'true', ...ia }));
-    else if (p.formato === 'historia') for (const image_url of urls) contenedores.push(await crear({ media_type: 'STORIES', image_url, ...ia }));
-    else if (urls.length === 1) contenedores.push(await crear({ image_url: urls[0], caption, ...ia }));
+    if (p.formato === 'reel') contenedores.push(await crear({ media_type: 'REELS', video_url: urls[0], caption, share_to_feed: 'true' }));
+    else if (p.formato === 'historia') for (const image_url of urls) contenedores.push(await crear({ media_type: 'STORIES', image_url }));
+    else if (urls.length === 1) contenedores.push(await crear({ image_url: urls[0], caption }));
     else {
       const hijos = []; for (const image_url of urls) hijos.push(await crear({ image_url, is_carousel_item: 'true' }));
-      contenedores.push(await crear({ media_type: 'CAROUSEL', children: hijos.join(','), caption, ...ia }));
+      contenedores.push(await crear({ media_type: 'CAROUSEL', children: hijos.join(','), caption }));
     }
     // Se marca antes de publicar: si se corta acá, no se vuelve a publicar solo.
     guardar(p, { estado: 'publicando' });
