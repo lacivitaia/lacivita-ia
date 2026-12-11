@@ -1,9 +1,9 @@
-// npm run aprobar -- 001 007   (o "todo", o "quiz"). Cada día: un reel a las 15 y un post a las 19. Historias: una a las 12.
+// npm run aprobar -- 001 007   (o "todo", o "quiz"). Cada día: un reel a las 10 y un post a las 19. Historias: una a las 12.
 // Si el borrador ya tiene una fecha futura en "publicar", se respeta.
 // Los quizzes no llevan fecha: entran en la rotación diaria de src/quiz.mjs.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { leerPiezas } from './piezas.mjs';
-const ids = process.argv.slice(2), todas = leerPiezas(), HORA = { historia: 12, reel: 15, post: 19 };
+const ids = process.argv.slice(2), todas = leerPiezas(), HORA = { historia: 12, reel: 10, post: 19 };
 if (!ids.length) { console.log('Borradores:', todas.filter(p => p.estado === 'borrador').map(p => p.id).join(', ') || 'ninguno'); process.exit(0); }
 const ocupados = new Set(todas.filter(p => p.publicar).map(p => p.formato + Date.parse(p.publicar)));
 for (const p of todas.filter(p => p.estado === 'borrador' && (ids[0] === 'todo' || ids.some(i => p.id.startsWith(i))))) {

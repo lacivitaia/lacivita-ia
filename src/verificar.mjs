@@ -16,7 +16,7 @@ const correr = {
   async java(c) {
     const d = mkdtempSync(join(tmpdir(), 'lcv-'));
     try {
-      writeFileSync(join(d, 'Main.java'), `import java.util.*;\npublic class Main { public static void main(String[] args_) {\n${c}\n} }`);
+      writeFileSync(join(d, 'Main.java'), `import java.util.*; import java.time.*; import java.time.format.*;\npublic class Main { public static void main(String[] args_) {\n${c}\n} }`);
       return execFileSync('java', [join(d, 'Main.java')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
     } finally { rmSync(d, { recursive: true }); }
   },

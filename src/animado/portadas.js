@@ -140,6 +140,12 @@ const DIBUJOS = {
     m.caja(2.4, 0, 0, 2.9, 3, 2.6, TINTA, { frente: '150', tam: 1.1 }); m.caja(2.4, 3, 0, 2.9, 2, 2.6, ROJO, { frente: '+100', tinta: BLANCO, tam: 1 });
     m.cartel('before', -2.4, 4.4, 0, { px: 46 }); m.cartel('after the JOIN', 2.4, 6.1, 0, { px: 46 });
   },
+  anoCorrido(m) {
+    mirar(m, { y: 2.5, giro: .45, alto: .3, dist: 22, cy: 910 });
+    [[-2.4, 'yyyy', '2026', TINTA], [2.4, 'YYYY', '2027', ROJO]].forEach(([x, letra, ano, c]) => {
+      m.caja(x, 0, 0, 3.6, 2, 2.6, BLANCO, { frente: letra, tam: 1.1 }); m.caja(x, 2, 0, 3.6, 2.4, 2.6, c, { frente: ano, tinta: BLANCO, tam: 1.4 });
+    });
+  },
   fachada(m) {
     mirar(m, { x: -.8, y: 1.9, z: .6, giro: .62, alto: .3, dist: 19, cy: 915 });
     m.caja(0, 0, -.6, 6.6, 4, .25, BLANCO, { frente: '100%', tam: 2.3 });

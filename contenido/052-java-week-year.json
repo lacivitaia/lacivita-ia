@@ -1,0 +1,33 @@
+{
+  "estado": "borrador",
+  "publicar": "2026-12-31T22:00:00.000Z",
+  "formato": "post",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "One letter moves\nDec 31 to the\nwrong year",
+      "dibujo": "anoCorrido"
+    },
+    {
+      "titulo": "Same date, two patterns",
+      "codigo": "var d = LocalDate.of(2026, 12, 31);\n\nvar a = DateTimeFormatter\n    .ofPattern(\"yyyy-MM-dd\", Locale.US);\nvar b = DateTimeFormatter\n    .ofPattern(\"YYYY-MM-dd\", Locale.US);\n\nSystem.out.println(a.format(d));\nSystem.out.println(b.format(d));",
+      "salida": "2026-12-31\n2027-12-31"
+    },
+    {
+      "titulo": "`YYYY` is the year of the week",
+      "texto": "`yyyy` is the calendar year. `YYYY` is the year that owns the week.\n\nIn the US, the week of January 1 is week 1 of the new year. This time it starts on December 27."
+    },
+    {
+      "titulo": "It works all year, then breaks",
+      "codigo": "var f = DateTimeFormatter\n    .ofPattern(\"YYYY-MM-dd\", Locale.US);\n\nfor (int day : List.of(26, 27))\n    System.out.println(\n        LocalDate.of(2026, 12, day).format(f));",
+      "salida": "2026-12-26\n2027-12-27"
+    },
+    {
+      "titulo": "Write it in lowercase",
+      "texto": "Use `yyyy-MM-dd`, or `LocalDate.toString()`, which already gives that format.\n\nThen test your dates with December 31, not with a day in June."
+    }
+  ],
+  "texto": "Java date format: YYYY and yyyy are not the same, and the last days of December prove it.\n\nyyyy is the calendar year. YYYY is the week-based year, so a date in the last week of December can print the next year. It depends on the locale, because not every country counts weeks the same way.\n\nSearch your code for YYYY today, and save this for next December.\n\n#java #javadeveloper #javaprogramming #datetime #backenddevelopment"
+}
