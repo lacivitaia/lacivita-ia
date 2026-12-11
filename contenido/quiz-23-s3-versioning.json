@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cloud",
+  "laminas": [
+    {
+      "titulo": "You deleted a file from S3. Is it gone?",
+      "texto": "The bucket has versioning on, and you didn't pick a version.",
+      "opciones": [
+        "No, you can get it back",
+        "Yes, forever"
+      ]
+    },
+    {
+      "titulo": "A. No, you can get it back",
+      "texto": "A simple delete only adds a delete marker on top. The earlier versions are still there."
+    }
+  ]
+}

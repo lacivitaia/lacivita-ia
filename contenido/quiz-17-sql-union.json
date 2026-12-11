@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "titulo": "What does it return?",
+      "codigo": "SELECT COUNT(*) FROM (\n  SELECT 1 AS n UNION SELECT 1\n) AS t;",
+      "opciones": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "titulo": "A. It returns 1",
+      "codigo": "SELECT COUNT(*) FROM (\n  SELECT 1 AS n UNION SELECT 1\n) AS t;",
+      "salida": "1",
+      "texto": "`UNION` removes duplicate rows. `UNION ALL` keeps them, and would return 2."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "ml",
+  "laminas": [
+    {
+      "titulo": "100% on training data, 60% on new data",
+      "texto": "What is it called?",
+      "opciones": [
+        "Overfitting",
+        "Underfitting",
+        "A great model"
+      ]
+    },
+    {
+      "titulo": "A. Overfitting",
+      "texto": "It learned the training examples too closely and doesn't work as well on new ones."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "data",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Data engineering roadmap in 9 steps"
+    },
+    {
+      "titulo": "Start with the daily tools",
+      "pasos": [
+        {
+          "titulo": "SQL",
+          "detalle": "Joins, GROUP BY and window functions"
+        },
+        {
+          "titulo": "Python",
+          "detalle": "Files, APIs and functions"
+        },
+        {
+          "titulo": "Git and the terminal"
+        }
+      ]
+    },
+    {
+      "titulo": "Learn to shape data",
+      "desde": 4,
+      "pasos": [
+        {
+          "titulo": "Keys and normalization"
+        },
+        {
+          "titulo": "Facts and dimensions",
+          "detalle": "What happened, and who, where and when"
+        },
+        {
+          "titulo": "Databases vs. data warehouses",
+          "detalle": "Many small writes vs. big reads"
+        }
+      ]
+    },
+    {
+      "titulo": "Move it without surprises",
+      "desde": 7,
+      "pasos": [
+        {
+          "titulo": "Batch pipelines",
+          "detalle": "Safe to run twice"
+        },
+        {
+          "titulo": "Scheduling",
+          "detalle": "With Airflow or similar"
+        },
+        {
+          "titulo": "Data tests",
+          "detalle": "Nulls, duplicates and row counts"
+        }
+      ]
+    },
+    {
+      "titulo": "Later, when you need scale",
+      "texto": "Cloud warehouses, Spark and Kafka.\n\nThey solve problems of size and speed. They are easier to learn once you've had those problems."
+    },
+    {
+      "titulo": "A project that shows it all",
+      "pasos": [
+        {
+          "titulo": "Pull data from a public API every day"
+        },
+        {
+          "titulo": "Load it into PostgreSQL"
+        },
+        {
+          "titulo": "Transform it with SQL"
+        },
+        {
+          "titulo": "Add tests and a schedule"
+        }
+      ]
+    }
+  ],
+  "texto": "You don't need Spark to start. You need SQL, Python and a pipeline that doesn't break when it runs twice.\n\nThis is one possible order. Adapt it to the job you want.\n\nSave it for later. What would you add?\n\n#dataengineering #sql #python #data #roadmap"
+}

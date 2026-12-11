@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cloud",
+  "laminas": [
+    {
+      "titulo": "One policy allows it. Another one denies it",
+      "texto": "Both apply to the same AWS user. What happens?",
+      "opciones": [
+        "Denied",
+        "Allowed"
+      ]
+    },
+    {
+      "titulo": "A. Denied",
+      "texto": "In AWS IAM, an explicit deny always beats an allow, no matter how many policies allow it."
+    }
+  ]
+}

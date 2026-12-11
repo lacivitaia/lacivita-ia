@@ -1,0 +1,41 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "reel",
+  "tema": "cloud",
+  "lenguaje": "python",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "99.9% uptime still means 43 minutes down",
+      "segundos": 2.5
+    },
+    {
+      "titulo": "Do the math",
+      "codigo": "minutes = 30 * 24 * 60\n\nprint(round(minutes * 0.001, 1))",
+      "salida": "43.2",
+      "texto": "Minutes of downtime allowed in 30 days.",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Every nine changes a lot",
+      "previo": "minutes = 30 * 24 * 60",
+      "codigo": "for down in [0.01, 0.001, 0.0001]:\n    print(round(minutes * down, 1))",
+      "salida": "432.0\n43.2\n4.3",
+      "texto": "99%, 99.9% and 99.99%.",
+      "segundos": 6
+    },
+    {
+      "titulo": "Need two services at once?",
+      "codigo": "print(round(0.999 * 0.999 * 100, 2))",
+      "salida": "99.8",
+      "texto": "If they fail independently, your app is less available than either one.",
+      "segundos": 6
+    },
+    {
+      "titulo": "Ask how many minutes, not how many nines",
+      "segundos": 3.5
+    }
+  ],
+  "texto": "99.9% sounds perfect until you turn it into minutes.\n\nIn a 30-day month: 99% is 432 minutes, 99.9% is 43 and 99.99% is about 4.\n\n#cloud #aws #devops #sre #softwareengineering"
+}

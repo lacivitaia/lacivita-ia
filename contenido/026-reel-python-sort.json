@@ -1,0 +1,38 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "reel",
+  "tema": "python",
+  "lenguaje": "python",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "You sorted your list and got None",
+      "segundos": 2.5
+    },
+    {
+      "titulo": "Try it",
+      "codigo": "nums = [3, 1, 2]\nnums = nums.sort()\nprint(nums)",
+      "salida": "None",
+      "segundos": 5
+    },
+    {
+      "titulo": "`sort()` works on the list itself",
+      "texto": "It changes the list you already have and returns `None`. Then you saved that `None` on top of your list.",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Don't assign it",
+      "codigo": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)",
+      "salida": "[1, 2, 3]",
+      "segundos": 4.5
+    },
+    {
+      "titulo": "Want a new list? `sorted`",
+      "codigo": "nums = [3, 1, 2]\nprint(sorted(nums))\nprint(nums)",
+      "salida": "[1, 2, 3]\n[3, 1, 2]",
+      "segundos": 5.5
+    }
+  ],
+  "texto": "list.sort() changes the list and returns None. sorted() leaves it alone and gives you a new one.\n\nSame story with append, reverse and extend: they return None too.\n\n#python #programming #coding #learntocode #pythontips"
+}

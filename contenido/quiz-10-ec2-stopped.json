@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cloud",
+  "laminas": [
+    {
+      "titulo": "You stopped your server. Are you still paying?",
+      "texto": "An EC2 instance with an EBS disk.",
+      "opciones": [
+        "Yes",
+        "No, nothing"
+      ]
+    },
+    {
+      "titulo": "A. Yes, for the disk",
+      "texto": "A stopped EC2 instance has no usage charge, but its EBS volumes still hold your data, and you pay for that."
+    }
+  ]
+}

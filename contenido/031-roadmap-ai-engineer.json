@@ -1,0 +1,80 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "ia",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "AI engineer roadmap in 9 steps"
+    },
+    {
+      "titulo": "Start with the base",
+      "pasos": [
+        {
+          "titulo": "Python and APIs"
+        },
+        {
+          "titulo": "The idea behind ML",
+          "detalle": "Training, testing and overfitting"
+        },
+        {
+          "titulo": "How LLMs work",
+          "detalle": "Tokens, context and sampling"
+        }
+      ]
+    },
+    {
+      "titulo": "Build with a model",
+      "desde": 4,
+      "pasos": [
+        {
+          "titulo": "Prompts and structured output"
+        },
+        {
+          "titulo": "Embeddings and RAG",
+          "detalle": "Let it answer from your documents"
+        },
+        {
+          "titulo": "Tools and agents",
+          "detalle": "Let it call your functions"
+        }
+      ]
+    },
+    {
+      "titulo": "Make it reliable",
+      "desde": 7,
+      "pasos": [
+        {
+          "titulo": "Evals",
+          "detalle": "A fixed set of questions with known answers"
+        },
+        {
+          "titulo": "Limits and permissions",
+          "detalle": "Maximum steps, only the tools it needs"
+        },
+        {
+          "titulo": "Logs, cost and latency"
+        }
+      ]
+    },
+    {
+      "titulo": "Your first project",
+      "pasos": [
+        {
+          "titulo": "Write 20 questions about documents you know"
+        },
+        {
+          "titulo": "Answer them with RAG"
+        },
+        {
+          "titulo": "Compare with the right answers"
+        },
+        {
+          "titulo": "Change one thing and measure again"
+        }
+      ]
+    }
+  ],
+  "texto": "A demo is the easy part. Knowing if it got better or worse after a change is harder, so evals are on the list.\n\nThis is one possible order, not the only one.\n\nSave it. Which step are you on?\n\n#ai #aiengineering #llm #machinelearning #roadmap"
+}

@@ -1,0 +1,22 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "laminas": [
+    {
+      "titulo": "Five heads in a row. Chance of heads now?",
+      "texto": "It is a fair coin.",
+      "opciones": [
+        "Less than 50%",
+        "50%",
+        "More than 50%"
+      ]
+    },
+    {
+      "titulo": "B. Still 50%",
+      "texto": "The coin has no memory. Each flip is independent of the previous ones."
+    }
+  ]
+}

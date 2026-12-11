@@ -1,0 +1,36 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Python rounds 2.5 down"
+    },
+    {
+      "titulo": "Try it",
+      "codigo": "print(round(1.5))\nprint(round(2.5))\nprint(round(3.5))",
+      "salida": "2\n2\n4",
+      "texto": "Not a bug. Look at the results: all of them are even."
+    },
+    {
+      "titulo": "Halfway goes to the even one",
+      "texto": "If you always round halves up, your totals drift up too.\n\nGoing to the even number, some go up, some go down, and the errors tend to cancel out."
+    },
+    {
+      "titulo": "This one is different",
+      "codigo": "print(round(2.675, 2))",
+      "salida": "2.67",
+      "texto": "2.675 can't be stored exactly. The stored value is slightly smaller, so it isn't halfway."
+    },
+    {
+      "titulo": "If you need 2.5 to be 3",
+      "codigo": "from decimal import Decimal, ROUND_HALF_UP\n\nn = Decimal(\"2.5\")\nprint(n.quantize(Decimal(\"1\"), ROUND_HALF_UP))",
+      "salida": "3",
+      "texto": "With invoices or taxes, check which rule you have to follow."
+    }
+  ],
+  "texto": "Python's round() sends exact halves to the nearest even number. It's documented, and it avoids pushing your totals up.\n\nIf you need the rule you learned at school, use Decimal with ROUND_HALF_UP.\n\nDid you expect 3?\n\n#python #programming #coding #learntocode #datascience"
+}

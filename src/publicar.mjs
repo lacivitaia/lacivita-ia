@@ -3,6 +3,7 @@
 // Variables: IG_TOKEN, MEDIA_URL (base pública donde están los archivos de salida/)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { leerPiezas, archivos } from './piezas.mjs';
+import { quizDeHoy } from './quiz.mjs';
 
 if (existsSync('.env')) process.loadEnvFile('.env');
 const prueba = process.argv.includes('--prueba');
@@ -13,9 +14,11 @@ const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 const todas = leerPiezas();
 for (const p of todas) if (p.estado === 'publicando') console.error(`REVISAR ${p.id}: quedó a medias. Mirá en Instagram si salió y poné "publicado" o "aprobado".`);
-for (const p of todas) if (p.estado === 'aprobado' && Number.isNaN(Date.parse(p.publicar))) console.error(`REVISAR ${p.id}: aprobada pero sin fecha válida en "publicar".`);
-const listas = todas.filter(p => p.estado === 'aprobado' && Date.parse(p.publicar) <= Date.now())
+for (const p of todas) if (p.serie !== 'quiz' && p.estado === 'aprobado' && Number.isNaN(Date.parse(p.publicar))) console.error(`REVISAR ${p.id}: aprobada pero sin fecha válida en "publicar".`);
+const listas = todas.filter(p => p.serie !== 'quiz' && p.estado === 'aprobado' && Date.parse(p.publicar) <= Date.now())
   .sort((a, b) => Date.parse(a.publicar) - Date.parse(b.publicar)).slice(0, MAX_POR_VEZ);
+const quiz = quizDeHoy(todas);
+if (quiz) listas.unshift(quiz);
 if (!listas.length) { console.log('Nada para publicar.'); process.exit(0); }
 if (prueba) { for (const p of listas) console.log('Publicaría', p.id, archivos(p)); process.exit(0); }
 if (!TOKEN || !BASE) { console.error('Faltan IG_TOKEN o MEDIA_URL'); process.exit(1); }
@@ -59,10 +62,10 @@ for (const p of listas) {
       contenedores.push(await crear({ media_type: 'CAROUSEL', children: hijos.join(','), caption }));
     }
     // Se marca antes de publicar: si se corta acá, no se vuelve a publicar solo.
-    guardar(p, { estado: 'publicando' });
+    guardar(p, { estado: 'publicando', publicado: new Date().toISOString() });
     const ids = [];
     for (const creation_id of contenedores) { enviado++; ids.push((await api('POST', `${yo.id}/media_publish`, { creation_id })).id); }
-    guardar(p, { estado: 'publicado', publicado: new Date().toISOString(), ids });
+    guardar(p, { estado: p.serie === 'quiz' ? 'aprobado' : 'publicado', publicado: new Date().toISOString(), ids });
     console.log('Publicado', p.id);
   } catch (e) { fallas++; console.error('FALLÓ', p.id, enviado ? '(puede haber salido, revisalo)' : '', e.message); }
 }

@@ -13,6 +13,12 @@ Genera y publica carruseles, historias y reels en Instagram con la API oficial.
 | `npm run publicar -- --prueba` | Muestra qué saldría ahora, sin publicar |
 | `npm run token` | Comprueba el token de `.env` y cuándo vence. Con `-- --github` también lo guarda como secreto del repositorio |
 
+## Quiz diario
+
+Las piezas `contenido/quiz-*.json` no llevan fecha. Una vez aprobadas (`npm run aprobar -- quiz`), GitHub publica una por día en historias desde las 12. Primero salen las nuevas; cuando se terminan, vuelve la que hace más tiempo que no sale, con al menos 20 días entre repeticiones. Para sacar una de la rotación, poné su `estado` en `borrador`.
+
+## Aprobación
+
 Solo se publica lo que está en estado `aprobado`. Después de aprobar hay que subir los cambios a GitHub.
 
 ## Puesta en marcha (una sola vez)

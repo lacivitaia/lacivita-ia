@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "int x = Integer.MAX_VALUE;\nSystem.out.println(x + 1 < x);",
+      "opciones": [
+        "true",
+        "false",
+        "It throws an error"
+      ]
+    },
+    {
+      "titulo": "A. It prints true",
+      "codigo": "int x = Integer.MAX_VALUE;\nSystem.out.println(x + 1 < x);",
+      "salida": "true",
+      "texto": "After the largest `int` comes the smallest one. Java doesn't complain. `Math.addExact` does."
+    }
+  ]
+}

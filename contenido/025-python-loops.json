@@ -1,0 +1,36 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "4 loops Python already wrote for you"
+    },
+    {
+      "titulo": "Need the position? `enumerate`",
+      "codigo": "names = [\"Ana\", \"Leo\"]\n\nfor i, name in enumerate(names, start=1):\n    print(i, name)",
+      "salida": "1 Ana\n2 Leo"
+    },
+    {
+      "titulo": "Two lists at once? `zip`",
+      "codigo": "names = [\"Ana\", \"Leo\"]\nscores = [90, 75]\n\nfor name, score in zip(names, scores):\n    print(name, score)",
+      "salida": "Ana 90\nLeo 75",
+      "texto": "It stops at the shortest list."
+    },
+    {
+      "titulo": "Counting things? `Counter`",
+      "codigo": "from collections import Counter\n\nprint(Counter(\"banana\").most_common(2))",
+      "salida": "[('a', 3), ('n', 2)]"
+    },
+    {
+      "titulo": "Is there at least one? `any`",
+      "codigo": "temps = [18, 21, 35]\n\nprint(any(t > 30 for t in temps))\nprint(all(t > 30 for t in temps))",
+      "salida": "True\nFalse",
+      "texto": "`all` asks if every one of them passes."
+    }
+  ],
+  "texto": "enumerate, zip, Counter and any. All of them come with Python.\n\nLess code to write, and the name already says what the loop does.\n\nSave it for your next script. Which one do you use the most?\n\n#python #programming #coding #learntocode #pythontips"
+}

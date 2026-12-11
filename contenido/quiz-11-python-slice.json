@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "nums = [1, 2, 3]\nprint(nums[5:])",
+      "opciones": [
+        "IndexError",
+        "None",
+        "[]"
+      ]
+    },
+    {
+      "titulo": "C. It prints []",
+      "codigo": "nums = [1, 2, 3]\nprint(nums[5:])",
+      "salida": "[]",
+      "texto": "A slice out of range gives an empty list. `nums[5]`, without the colon, does raise `IndexError`."
+    }
+  ]
+}

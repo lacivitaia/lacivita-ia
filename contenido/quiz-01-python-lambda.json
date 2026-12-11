@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "fs = [lambda: i for i in range(3)]\nprint(fs[0]())",
+      "opciones": [
+        "0",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "titulo": "C. It prints 2",
+      "codigo": "fs = [lambda: i for i in range(3)]\nprint(fs[0]())",
+      "salida": "2",
+      "texto": "The three functions share the same `i`, and read it when you call them. By then it is 2."
+    }
+  ]
+}

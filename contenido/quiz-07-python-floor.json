@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "print(-7 // 2)",
+      "opciones": [
+        "-4",
+        "-3",
+        "-3.5"
+      ]
+    },
+    {
+      "titulo": "A. It prints -4",
+      "codigo": "print(-7 // 2)",
+      "salida": "-4",
+      "texto": "`//` rounds down, towards minus infinity. In Java and C++, `-7 / 2` gives -3."
+    }
+  ]
+}

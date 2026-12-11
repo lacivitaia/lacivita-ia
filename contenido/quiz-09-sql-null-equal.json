@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "titulo": "What does it return?",
+      "codigo": "SELECT CASE WHEN NULL = NULL\n  THEN 'equal'\n  ELSE 'not equal' END;",
+      "opciones": [
+        "not equal",
+        "equal"
+      ]
+    },
+    {
+      "titulo": "A. It returns not equal",
+      "codigo": "SELECT CASE WHEN NULL = NULL\n  THEN 'equal'\n  ELSE 'not equal' END;",
+      "salida": "not equal",
+      "texto": "`NULL = NULL` isn't true: it is NULL, unknown. To check for it, use `IS NULL`."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "from statistics import correlation\n\nx = [-2, -1, 0, 1, 2]\ny = [4, 1, 0, 1, 4]\nprint(correlation(x, y))",
+      "opciones": [
+        "1.0",
+        "0.5",
+        "0.0"
+      ]
+    },
+    {
+      "titulo": "C. It prints 0.0",
+      "codigo": "from statistics import correlation\n\nx = [-2, -1, 0, 1, 2]\ny = [4, 1, 0, 1, 4]\nprint(correlation(x, y))",
+      "salida": "0.0",
+      "texto": "And yet `y` is exactly `x` squared. Correlation only measures straight-line relationships."
+    }
+  ]
+}

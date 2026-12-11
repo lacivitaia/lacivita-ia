@@ -23,7 +23,7 @@ dialog{border:0;padding:0;background:#15191e;color:inherit;border-radius:12px;wi
 .lado{flex:1 1 260px;padding:20px}.lado pre{white-space:pre-wrap;font:inherit;margin:14px 0 0}.id{color:#a8adb3;font-size:13px}
 .barra{display:flex;gap:10px;align-items:center;margin-bottom:14px}.barra button{background:#2b3138;border-radius:8px;padding:8px 14px}.barra button:disabled{opacity:.35;cursor:default}.barra .x{margin-left:auto}
 </style><main><header><img src="/perfil/foto.jpg" alt="Foto de perfil"><div><h1>lacivita.ia</h1><p>${esc(nombre)}</p><p>${bio.map(esc).join('<br>')}</p></div></header>
-<div class="historias">${historias.map(p => `<button data-id="${p.id}"><img src="/${p.archivos[0]}" alt="">${esc(p.id.slice(4).replace('historia-', ''))}</button>`).join('')}</div>
+<div class="historias">${historias.map(p => `<button data-id="${p.id}"><img src="/${p.archivos[0]}" alt="">${esc(p.id.replace(/^\d+-(historia-)?/, ''))}</button>`).join('')}</div>
 <div class="feed">${feed.map(p => `<button data-id="${p.id}" aria-label="${esc(p.id)}">${mini(p)}</button>`).join('')}</div></main>
 <dialog><div class="visor"><div class="medio"></div><div class="lado"><div class="barra"><button class="ant">Anterior</button><span class="n"></span><button class="sig">Siguiente</button><button class="x">Cerrar</button></div><div class="id"></div><pre></pre></div></div></dialog>
 <script>const P=${JSON.stringify(todas).replace(/</g, '\\u003c')},D=document.querySelector('dialog'),$=s=>D.querySelector(s);let p,i;

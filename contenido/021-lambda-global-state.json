@@ -1,0 +1,33 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "cloud",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Your Lambda can remember the last user"
+    },
+    {
+      "titulo": "Two calls, one cart",
+      "codigo": "cart = []\n\ndef handler(event, context):\n    cart.append(event[\"item\"])\n    return cart\n\nprint(handler({\"item\": \"book\"}, None))\nprint(handler({\"item\": \"lamp\"}, None))",
+      "salida": "['book']\n['book', 'lamp']",
+      "texto": "The second call sees the item from the first one."
+    },
+    {
+      "titulo": "Lambda can reuse the environment",
+      "texto": "Code outside the handler runs when the environment starts. Later calls can find those objects still there.\n\nOr not. You can't count on it either way."
+    },
+    {
+      "titulo": "Keep request data inside",
+      "codigo": "def handler(event, context):\n    cart = []\n    cart.append(event[\"item\"])\n    return cart\n\nprint(handler({\"item\": \"book\"}, None))\nprint(handler({\"item\": \"lamp\"}, None))",
+      "salida": "['book']\n['lamp']"
+    },
+    {
+      "titulo": "What does belong outside",
+      "texto": "SDK clients and database connections. Creating them once makes later calls faster.\n\nUser data, never."
+    }
+  ],
+  "texto": "AWS Lambda can reuse the same execution environment for several calls, so global variables may survive from one to the next.\n\nGreat for connections. Dangerous for user data.\n\nThe example runs both calls in the same Python process, to show what happens when the environment is reused.\n\n#aws #lambda #serverless #python #cloud"
+}

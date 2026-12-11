@@ -1,0 +1,103 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Python roadmap: 9 steps, in order"
+    },
+    {
+      "titulo": "First, small programs",
+      "pasos": [
+        {
+          "titulo": "Variables, types and strings"
+        },
+        {
+          "titulo": "Conditions and loops"
+        },
+        {
+          "titulo": "Functions",
+          "detalle": "Split a problem into pieces you can test"
+        }
+      ]
+    },
+    {
+      "titulo": "Then, real data",
+      "desde": 4,
+      "pasos": [
+        {
+          "titulo": "Lists, dicts and sets",
+          "detalle": "And when to use each one"
+        },
+        {
+          "titulo": "Files, CSV and JSON"
+        },
+        {
+          "titulo": "Errors and exceptions",
+          "detalle": "Read the last line of the traceback first"
+        }
+      ]
+    },
+    {
+      "titulo": "Then, work like a developer",
+      "desde": 7,
+      "pasos": [
+        {
+          "titulo": "Git and GitHub"
+        },
+        {
+          "titulo": "Virtual environments and pip",
+          "detalle": "One environment per project"
+        },
+        {
+          "titulo": "Tests with pytest"
+        }
+      ]
+    },
+    {
+      "titulo": "Now pick one path",
+      "tabla": [
+        [
+          "If you like",
+          "Start with"
+        ],
+        [
+          "Web",
+          "FastAPI or Django"
+        ],
+        [
+          "Data",
+          "pandas and SQL"
+        ],
+        [
+          "Automation",
+          "requests and public APIs"
+        ]
+      ]
+    },
+    {
+      "titulo": "Build at every stage",
+      "tabla": [
+        [
+          "After step",
+          "Build"
+        ],
+        [
+          "3",
+          "A guessing game"
+        ],
+        [
+          "6",
+          "An expense tracker that reads a CSV"
+        ],
+        [
+          "9",
+          "The same tracker, with tests, on GitHub"
+        ]
+      ]
+    }
+  ],
+  "texto": "One possible order, not the only one. The important part is building something before moving on.\n\nDon't wait until you finish all the steps to start a project: a small one after step 3 shows you what you didn't understand yet.\n\nSave it and tell me: which step are you on?\n\n#python #learntocode #programming #roadmap #coding"
+}

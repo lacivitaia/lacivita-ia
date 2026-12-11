@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "System.out.println('a' + 1);",
+      "opciones": [
+        "a1",
+        "b",
+        "98"
+      ]
+    },
+    {
+      "titulo": "C. It prints 98",
+      "codigo": "System.out.println('a' + 1);",
+      "salida": "98",
+      "texto": "A `char` is a number. `'a'` is 97, so the sum is 98. With double quotes, `\"a\" + 1`, you get `a1`."
+    }
+  ]
+}

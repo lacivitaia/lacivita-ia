@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "titulo": "What does it return?",
+      "codigo": "CREATE TABLE t (x INT);\nINSERT INTO t VALUES (7), (NULL), (9);\nSELECT COUNT(x) FROM t;",
+      "opciones": [
+        "2",
+        "3",
+        "NULL"
+      ]
+    },
+    {
+      "titulo": "A. It returns 2",
+      "codigo": "CREATE TABLE t (x INT);\nINSERT INTO t VALUES (7), (NULL), (9);\nSELECT COUNT(x) FROM t;",
+      "salida": "2",
+      "texto": "`COUNT(x)` skips NULLs. To count every row, use `COUNT(*)`."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "print(sorted([\"b\", \"A\", \"c\", \"B\"]))",
+      "opciones": [
+        "['A', 'b', 'B', 'c']",
+        "['A', 'B', 'b', 'c']"
+      ]
+    },
+    {
+      "titulo": "B. Uppercase goes first",
+      "codigo": "print(sorted([\"b\", \"A\", \"c\", \"B\"]))",
+      "salida": "['A', 'B', 'b', 'c']",
+      "texto": "Python compares character codes, and capitals come first. To ignore case: `key=str.lower`."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "int i = 5;\ni = i++;\nSystem.out.println(i);",
+      "opciones": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "titulo": "A. It prints 5",
+      "codigo": "int i = 5;\ni = i++;\nSystem.out.println(i);",
+      "salida": "5",
+      "texto": "`i++` adds 1, but returns the old value. Then the assignment puts that 5 back."
+    }
+  ]
+}

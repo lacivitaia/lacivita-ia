@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "vector<int> v{3, 5};\ncout << v.size();",
+      "opciones": [
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "titulo": "A. It prints 2",
+      "codigo": "vector<int> v{3, 5};\ncout << v.size();",
+      "salida": "2",
+      "texto": "Braces list the elements: 3 and 5. With parentheses, `v(3, 5)` is three elements equal to 5."
+    }
+  ]
+}

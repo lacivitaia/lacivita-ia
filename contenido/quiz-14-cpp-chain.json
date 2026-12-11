@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "int x = 3 > 2 > 1;\ncout << x;",
+      "opciones": [
+        "1",
+        "0",
+        "It doesn't compile"
+      ]
+    },
+    {
+      "titulo": "B. It prints 0",
+      "codigo": "int x = 3 > 2 > 1;\ncout << x;",
+      "salida": "0",
+      "texto": "First `3 > 2` gives true, which is 1. Then `1 > 1` is false. In Python, `3 > 2 > 1` is `True`."
+    }
+  ]
+}

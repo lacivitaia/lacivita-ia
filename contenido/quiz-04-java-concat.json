@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "System.out.println(1 + 2 + \"3\");",
+      "opciones": [
+        "123",
+        "6",
+        "33"
+      ]
+    },
+    {
+      "titulo": "C. It prints 33",
+      "codigo": "System.out.println(1 + 2 + \"3\");",
+      "salida": "33",
+      "texto": "Java goes left to right: `1 + 2` is 3, and 3 plus the text `\"3\"` is `\"33\"`."
+    }
+  ]
+}

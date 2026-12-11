@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "d = {1: \"a\", True: \"b\"}\nprint(d)",
+      "opciones": [
+        "{1: 'a', True: 'b'}",
+        "{True: 'b'}",
+        "{1: 'b'}"
+      ]
+    },
+    {
+      "titulo": "C. It prints one key",
+      "codigo": "d = {1: \"a\", True: \"b\"}\nprint(d)",
+      "salida": "{1: 'b'}",
+      "texto": "`1 == True`, so they are the same key. The first key stays, and the last value wins."
+    }
+  ]
+}

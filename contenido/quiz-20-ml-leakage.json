@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "ml",
+  "laminas": [
+    {
+      "titulo": "You scale all the data, then split it",
+      "texto": "Train and test come from the scaled data. What went wrong?",
+      "opciones": [
+        "The test data leaked in",
+        "Nothing"
+      ]
+    },
+    {
+      "titulo": "A. The test data leaked in",
+      "texto": "The scaler already saw the test values. Split first, and fit it only on the training data."
+    }
+  ]
+}

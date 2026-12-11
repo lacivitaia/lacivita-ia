@@ -1,0 +1,36 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "reel",
+  "tema": "python",
+  "lenguaje": "python",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "Same sum, twice. The second one is 0",
+      "segundos": 2.5
+    },
+    {
+      "titulo": "Try it",
+      "codigo": "squares = (n * n for n in range(4))\n\nprint(sum(squares))\nprint(sum(squares))",
+      "salida": "14\n0",
+      "segundos": 6
+    },
+    {
+      "titulo": "A generator gives each value once",
+      "texto": "The first `sum` used them all. The second one found nothing left, and the sum of nothing is 0.",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Need it twice? Use a list",
+      "codigo": "squares = [n * n for n in range(4)]\n\nprint(sum(squares))\nprint(sum(squares))",
+      "salida": "14\n14",
+      "segundos": 6
+    },
+    {
+      "titulo": "Parentheses: once. Brackets: as many times as you want.",
+      "segundos": 3.5
+    }
+  ],
+  "texto": "A generator doesn't store its values: it produces them one by one, and only once.\n\nThat saves memory with big data. But if you need to go through it twice, use a list.\n\nNo error, no warning. Just a 0.\n\n#python #programming #coding #learntocode #datascience"
+}

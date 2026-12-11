@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "llm",
+  "laminas": [
+    {
+      "titulo": "Does an LLM remember your last request?",
+      "texto": "Two separate calls to the model, one after the other.",
+      "opciones": [
+        "Not by itself",
+        "Yes, always"
+      ]
+    },
+    {
+      "titulo": "A. Not by itself",
+      "texto": "A model only sees what is in its context. To continue a chat, the earlier messages have to be sent again."
+    }
+  ]
+}

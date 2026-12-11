@@ -1,0 +1,26 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "titulo": "What does it return?",
+      "codigo": "SELECT COUNT(*)\nFROM users u\nLEFT JOIN orders o ON o.user_id = u.id\nWHERE o.total > 10;",
+      "texto": "Two users. Only one has an order, for 50.",
+      "opciones": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "titulo": "B. It returns 1",
+      "previo": "CREATE TABLE users (id INT); INSERT INTO users VALUES (1), (2); CREATE TABLE orders (user_id INT, total INT); INSERT INTO orders VALUES (1, 50);",
+      "codigo": "SELECT COUNT(*)\nFROM users u\nLEFT JOIN orders o ON o.user_id = u.id\nWHERE o.total > 10;",
+      "salida": "1",
+      "texto": "The user with no orders has a NULL `total`, so the `WHERE` drops it. Move the condition to the `ON`."
+    }
+  ]
+}

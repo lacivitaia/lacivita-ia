@@ -41,6 +41,11 @@ let mal = 0;
 for (const p of leerPiezas(process.argv[2])) {
   if (p.texto?.length > 2200) { mal++; console.error('MAL ', p.id, 'texto de más de 2200 caracteres'); }
   if ((p.texto?.match(/#[\p{L}\d_]+/gu) || []).length > 30) { mal++; console.error('MAL ', p.id, 'más de 30 hashtags'); }
+  if (p.serie === 'quiz') {
+    // La letra del título tiene que ser la opción que coincide con la salida real
+    const [q, r] = p.laminas, letra = r?.titulo.match(/^([A-D])\. /)?.[1], op = q.opciones?.['ABCD'.indexOf(letra)];
+    if (p.formato !== 'historia' || p.laminas.length !== 2 || !op || (r.salida && op !== r.salida) || (q.codigo && q.codigo !== r.codigo)) { mal++; console.error('MAL ', p.id, 'la respuesta no coincide con las opciones'); }
+  }
   for (const [i, s] of (p.laminas || p.escenas).entries()) {
     if (!s.codigo) continue;
     if (!s.salida) { console.log('--  ', p.id, i + 1, 'código sin salida: no se ejecutó'); continue; }

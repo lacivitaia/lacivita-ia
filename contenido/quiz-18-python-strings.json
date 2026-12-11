@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "name = \"ana\"\nname.upper()\nprint(name)",
+      "opciones": [
+        "ANA",
+        "Ana",
+        "ana"
+      ]
+    },
+    {
+      "titulo": "C. It prints ana",
+      "codigo": "name = \"ana\"\nname.upper()\nprint(name)",
+      "salida": "ana",
+      "texto": "Strings never change. `upper()` returns a new one, and here nobody saved it."
+    }
+  ]
+}

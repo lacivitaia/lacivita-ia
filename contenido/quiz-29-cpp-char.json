@@ -1,0 +1,25 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "char c = 'A' + 2;\ncout << c;",
+      "opciones": [
+        "67",
+        "A2",
+        "C"
+      ]
+    },
+    {
+      "titulo": "C. It prints C",
+      "codigo": "char c = 'A' + 2;\ncout << c;",
+      "salida": "C",
+      "texto": "The sum is 67, but `c` is a `char`, so it is shown as a letter. `cout << 'A' + 2` prints 67."
+    }
+  ]
+}

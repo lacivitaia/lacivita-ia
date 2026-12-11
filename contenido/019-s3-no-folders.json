@@ -1,0 +1,35 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "cloud",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "S3 has no folders"
+    },
+    {
+      "titulo": "But you can see them",
+      "texto": "The console shows `photos/` and `2026/`, like on your laptop.\n\nUnderneath, a general purpose bucket has no tree."
+    },
+    {
+      "titulo": "It is one flat list of keys",
+      "codigo": "keys = [\n    \"photos/2026/cat.jpg\",\n    \"photos/2026/dog.jpg\",\n    \"readme.txt\",\n]\nprint(len(keys))",
+      "salida": "3",
+      "texto": "Three objects. The slash is just another character in the name."
+    },
+    {
+      "titulo": "A folder is a shared prefix",
+      "previo": "keys = [\"photos/2026/cat.jpg\", \"photos/2026/dog.jpg\", \"readme.txt\"]",
+      "codigo": "prefix = \"photos/\"\n\nfor k in keys:\n    if k.startswith(prefix):\n        print(k)",
+      "salida": "photos/2026/cat.jpg\nphotos/2026/dog.jpg",
+      "texto": "Opening a folder is asking for the keys that start the same way."
+    },
+    {
+      "titulo": "Why it matters",
+      "texto": "You can't just rename a folder. Every object has to be copied to a new key, and the old one deleted.\n\nChoose your prefixes before you upload a million files."
+    }
+  ],
+  "texto": "General purpose buckets in Amazon S3 have a flat structure. The folders you see in the console are prefixes shared by several keys.\n\nIt sounds like a detail until you need to rename one with a million objects inside.\n\nHow do you organize your buckets?\n\n#aws #s3 #cloud #cloudcomputing #dataengineering"
+}

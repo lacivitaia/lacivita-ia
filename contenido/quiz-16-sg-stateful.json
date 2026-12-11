@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "cloud",
+  "laminas": [
+    {
+      "titulo": "Do replies need an outbound rule?",
+      "texto": "Your AWS security group allows HTTPS in, and has no outbound rules.",
+      "opciones": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "titulo": "B. No, they go out anyway",
+      "texto": "Security groups are stateful: if a request is allowed in, its response is allowed out."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "llm",
+  "laminas": [
+    {
+      "titulo": "Is one token the same as one word?",
+      "texto": "In an LLM.",
+      "opciones": [
+        "Yes",
+        "Not always"
+      ]
+    },
+    {
+      "titulo": "B. Not always",
+      "texto": "A long or rare word can be split into several tokens. How it is split depends on the model."
+    }
+  ]
+}

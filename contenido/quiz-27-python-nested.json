@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "grid = [[0]] * 2\ngrid[0].append(1)\nprint(grid)",
+      "opciones": [
+        "[[0, 1], [0]]",
+        "[[0, 1], [0, 1]]"
+      ]
+    },
+    {
+      "titulo": "B. Both rows change",
+      "codigo": "grid = [[0]] * 2\ngrid[0].append(1)\nprint(grid)",
+      "salida": "[[0, 1], [0, 1]]",
+      "texto": "`* 2` repeats the same inner list. For separate rows: `[[0] for _ in range(2)]`."
+    }
+  ]
+}

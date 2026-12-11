@@ -1,0 +1,29 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "cloud",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Two servers, one point of failure"
+    },
+    {
+      "titulo": "Both are in the same zone",
+      "texto": "An Availability Zone is one or more data centers with their own power and network.\n\nIf that zone has a problem, both servers have it too."
+    },
+    {
+      "titulo": "A Region has several zones",
+      "texto": "Every AWS Region has at least three, physically separate from each other.\n\nThey are connected by a fast private network."
+    },
+    {
+      "titulo": "So split them",
+      "texto": "Put each server in a different zone, with a load balancer in front.\n\nIf one zone fails, the other server can keep answering."
+    },
+    {
+      "titulo": "Now look at the database",
+      "texto": "Two web servers in two zones still go down together if they share one database in a single zone.\n\nFollow the whole path of a request and look for the part that exists only once."
+    }
+  ],
+  "texto": "Having two of something doesn't help if both depend on the same thing.\n\nRegion: a geographic area. Availability Zone: one or more separate data centers inside it.\n\nSave this for your next architecture diagram.\n\n#aws #cloud #cloudcomputing #devops #softwarearchitecture"
+}

@@ -1,0 +1,24 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "serie": "quiz",
+  "tema": "python",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "titulo": "What does it print?",
+      "codigo": "print(bool(\"False\"))",
+      "opciones": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "titulo": "A. It prints True",
+      "codigo": "print(bool(\"False\"))",
+      "salida": "True",
+      "texto": "Any string that isn't empty counts as true, even the word \"False\". Only `\"\"` is false."
+    }
+  ]
+}
