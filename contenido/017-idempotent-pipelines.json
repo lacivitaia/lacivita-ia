@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T11:04:41.832Z",
   "formato": "post",
   "tema": "data",
@@ -32,5 +32,9 @@
       "texto": "Run the job twice on a copy of your data.\n\nIf the totals change the second time, you found the bug before your boss did."
     }
   ],
-  "texto": "Networks fail, jobs time out, schedulers retry. If your pipeline only inserts, every retry can duplicate data.\n\nUse a unique key and an upsert, or replace the whole partition on each run.\n\nHave you ever shipped a duplicated report?\n\n#dataengineering #sql #data #etl #postgresql"
+  "texto": "Networks fail, jobs time out, schedulers retry. If your pipeline only inserts, every retry can duplicate data.\n\nUse a unique key and an upsert, or replace the whole partition on each run.\n\nHave you ever shipped a duplicated report?\n\n#dataengineering #sql #data #etl #postgresql",
+  "publicado": "2026-12-11T11:22:56.186Z",
+  "ids": [
+    "18202939939395347"
+  ]
 }

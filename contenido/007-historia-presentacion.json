@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T10:55:41.832Z",
   "formato": "historia",
   "tema": "ia",
@@ -9,5 +9,9 @@
       "titulo": "Code, data and AI",
       "texto": "Python, Java, C/C++, SQL, machine learning, LLMs and agents. Short examples you can run yourself."
     }
+  ],
+  "publicado": "2026-12-11T11:16:22.098Z",
+  "ids": [
+    "18191456047413611"
   ]
 }

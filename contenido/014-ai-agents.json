@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T10:58:41.832Z",
   "formato": "post",
   "tema": "ia",
@@ -25,5 +25,9 @@
       "texto": "A maximum number of steps.\nOnly the tools it needs.\nHuman approval for anything hard to undo."
     }
   ],
-  "texto": "A simple way to think about an AI agent: an LLM, some tools, and a loop.\n\nThe model decides what to call, your code runs it, and the result goes back to the model until the task is done.\n\nWhat would you automate first?\n\n#aiagents #llm #ai #artificialintelligence #programming"
+  "texto": "A simple way to think about an AI agent: an LLM, some tools, and a loop.\n\nThe model decides what to call, your code runs it, and the result goes back to the model until the task is done.\n\nWhat would you automate first?\n\n#aiagents #llm #ai #artificialintelligence #programming",
+  "publicado": "2026-12-11T11:18:03.072Z",
+  "ids": [
+    "18185264275441317"
+  ]
 }

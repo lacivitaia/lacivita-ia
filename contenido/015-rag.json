@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T11:02:41.832Z",
   "formato": "post",
   "tema": "llm",
@@ -30,5 +30,9 @@
       "texto": "If the right text isn't retrieved, the model can't use it.\n\nWhen RAG fails, check what it retrieved before you touch the prompt."
     }
   ],
-  "texto": "RAG stands for retrieval-augmented generation: search first, then answer using what you found.\n\nThe search in this example is a toy, but the two steps are the same in a real system.\n\nSave it for your next project.\n\n#rag #llm #ai #python #machinelearning"
+  "texto": "RAG stands for retrieval-augmented generation: search first, then answer using what you found.\n\nThe search in this example is a toy, but the two steps are the same in a real system.\n\nSave it for your next project.\n\n#rag #llm #ai #python #machinelearning",
+  "publicado": "2026-12-11T11:20:23.501Z",
+  "ids": [
+    "18002885664019142"
+  ]
 }

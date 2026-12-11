@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T10:56:41.832Z",
   "formato": "reel",
   "tema": "python",
@@ -34,5 +34,9 @@
       "segundos": 6
     }
   ],
-  "texto": "This isn't a Python bug: it happens in almost every language that uses binary floating point.\n\nTo compare, math.isclose. For money, Decimal created from strings.\n\n#python #programming #coding #learntocode #datascience"
+  "texto": "This isn't a Python bug: it happens in almost every language that uses binary floating point.\n\nTo compare, math.isclose. For money, Decimal created from strings.\n\n#python #programming #coding #learntocode #datascience",
+  "publicado": "2026-12-11T11:17:05.171Z",
+  "ids": [
+    "18138491479787808"
+  ]
 }

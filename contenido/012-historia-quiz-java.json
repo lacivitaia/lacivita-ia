@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T11:01:41.832Z",
   "formato": "historia",
   "tema": "java",
@@ -19,5 +19,10 @@
       "salida": "false",
       "texto": "`==` asks if they are the same object. To compare the text, `a.equals(b)`."
     }
+  ],
+  "publicado": "2026-12-11T11:19:42.447Z",
+  "ids": [
+    "17929796730442519",
+    "18326597524303461"
   ]
 }

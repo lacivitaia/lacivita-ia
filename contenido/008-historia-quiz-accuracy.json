@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T10:59:41.832Z",
   "formato": "historia",
   "tema": "ml",
@@ -16,5 +16,10 @@
       "titulo": "B. You can't tell from that",
       "texto": "A model that always answers \"not fraud\" also gets 99%.\n\nAnd it catches none. With imbalanced classes, look at precision and recall."
     }
+  ],
+  "publicado": "2026-12-11T11:18:21.930Z",
+  "ids": [
+    "18119131823622700",
+    "18169224898538716"
   ]
 }

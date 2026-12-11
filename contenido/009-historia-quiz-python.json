@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T10:57:41.832Z",
   "formato": "historia",
   "tema": "python",
@@ -19,5 +19,10 @@
       "salida": "[1, 2, 3, 4]",
       "texto": "`b = a` doesn't copy the list: it gives it a second name. To copy it, `a.copy()`."
     }
+  ],
+  "publicado": "2026-12-11T11:17:24.040Z",
+  "ids": [
+    "18038836625912569",
+    "18102890435425241"
   ]
 }

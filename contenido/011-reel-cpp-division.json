@@ -1,5 +1,5 @@
 {
-  "estado": "aprobado",
+  "estado": "publicado",
   "publicar": "2026-12-11T11:03:41.832Z",
   "formato": "reel",
   "tema": "cpp",
@@ -34,5 +34,9 @@
       "segundos": 6
     }
   ],
-  "texto": "In C and C++, dividing two integers gives you an integer. Storing the result in a double doesn't bring the decimals back, because the conversion happens afterwards.\n\nConvert one of them before dividing.\n\n#cpp #cplusplus #programming #coding #learntocode"
+  "texto": "In C and C++, dividing two integers gives you an integer. Storing the result in a double doesn't bring the decimals back, because the conversion happens afterwards.\n\nConvert one of them before dividing.\n\n#cpp #cplusplus #programming #coding #learntocode",
+  "publicado": "2026-12-11T11:21:07.794Z",
+  "ids": [
+    "17915801406597818"
+  ]
 }
