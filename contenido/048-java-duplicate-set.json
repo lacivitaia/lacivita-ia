@@ -1,0 +1,34 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-28T22:00:00.000Z",
+  "formato": "post",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "A Java Set with the same user twice",
+      "dibujo": "repetida"
+    },
+    {
+      "titulo": "Sets have no duplicates, right?",
+      "codigo": "class User {\n    String email;\n    User(String e) { email = e; }\n}\nSet<User> users = new HashSet<>();\nusers.add(new User(\"ana@example.com\"));\nusers.add(new User(\"ana@example.com\"));\n\nSystem.out.println(users.size());",
+      "salida": "2"
+    },
+    {
+      "titulo": "Same email, different objects",
+      "texto": "If your class doesn't say what \"equal\" means, Java only treats an object as equal to itself.\n\nThe Set sees two different users."
+    },
+    {
+      "titulo": "A record compares the values",
+      "texto": "Records have been standard since Java 16.",
+      "codigo": "record User(String email) {}\n\nSet<User> users = new HashSet<>();\nusers.add(new User(\"ana@example.com\"));\nusers.add(new User(\"ana@example.com\"));\n\nSystem.out.println(users.size());",
+      "salida": "1"
+    },
+    {
+      "titulo": "Can't use a record?",
+      "texto": "Write `equals` and `hashCode` together, using the same fields.\n\nWith only one of them, a `HashSet` can still keep duplicates."
+    }
+  ],
+  "texto": "A Java HashSet can hold the same user twice if your class doesn't say what \"equal\" means.\n\nHashSet uses hashCode and equals to find duplicates. A normal class inherits both from Object, where every object is only equal to itself.\n\nA record generates them from its fields.\n\nSave it for the next time a Set has \"duplicates\".\n\n#java #javaprogramming #javadeveloper #datastructures #backenddevelopment"
+}

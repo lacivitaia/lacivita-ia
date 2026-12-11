@@ -7,7 +7,7 @@
   "lenguaje": "cpp",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "What does this C++ pointer print?",
       "codigo": "int a[] = {10, 20, 30};\ncout << *(a + 1);",
       "opciones": [
         "11",

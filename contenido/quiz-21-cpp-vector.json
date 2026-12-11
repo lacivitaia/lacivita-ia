@@ -7,7 +7,7 @@
   "lenguaje": "cpp",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "How many items does this C++ vector have?",
       "codigo": "vector<int> v{3, 5};\ncout << v.size();",
       "opciones": [
         "2",

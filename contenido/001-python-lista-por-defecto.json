@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-28T22:00:00.000Z",
+  "publicar": "2026-12-18T22:00:00.000Z",
   "formato": "post",
   "tema": "python",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Your function remembers things it shouldn't"
+      "titulo": "Your function remembers things it shouldn't",
+      "dibujo": "recuerda"
     },
     {
       "titulo": "What does it print?",
@@ -29,5 +30,5 @@
       "texto": "Lists, dicts, sets and your own objects.\n\nNumbers, strings and `None` are safe because they can't be modified."
     }
   ],
-  "texto": "Python evaluates default values once, when the function is defined. If that default is a list or a dict, every call shares the same object.\n\nUse None and create the list inside.\n\nHas this one caught you? Tell me in the comments.\n\n#python #programming #coding #learntocode #softwaredevelopment"
+  "texto": "Python default arguments are created once, not on every call. That's why your function \"remembers\" the last list.\n\nThe default is built when the function is defined. If it is a list or a dict, every call shares the same object.\n\nUse None as the default and create the list inside.\n\nHas this one caught you?\n\n#python #pythontips #pythonprogramming #learnpython #cleancode"
 }

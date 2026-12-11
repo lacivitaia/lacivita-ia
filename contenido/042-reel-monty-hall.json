@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-21T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "data",
+  "lenguaje": "python",
+  "animacion": "puertas",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "3 doors, 1 prize. Would you switch?",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "You pick one. The host opens an empty one",
+      "segundos": 4.8
+    },
+    {
+      "titulo": "Play it 300 times",
+      "segundos": 7
+    },
+    {
+      "titulo": "Switching wins twice as often",
+      "codigo": "pick = 1\nprizes = [1, 2, 3]\n\nprint(sum(p == pick for p in prizes), \"stay\")\nprint(sum(p != pick for p in prizes), \"switch\")",
+      "salida": "1 stay\n2 switch",
+      "texto": "Staying wins 1 time in 3: when your first pick was right.",
+      "segundos": 8
+    }
+  ],
+  "texto": "The Monty Hall problem: your first pick is right 1 time in 3, and opening a door doesn't change that.\n\nThe host knows where the prize is and always opens an empty door you did not pick. So the other closed door wins the other 2 times.\n\nWould you have switched?\n\n#montyhall #probability #statistics #datascience #mathpuzzle"
+}

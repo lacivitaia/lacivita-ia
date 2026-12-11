@@ -7,7 +7,7 @@
   "lenguaje": "sql",
   "laminas": [
     {
-      "titulo": "What does it return?",
+      "titulo": "Is NULL equal to NULL in SQL?",
       "codigo": "SELECT CASE WHEN NULL = NULL\n  THEN 'equal'\n  ELSE 'not equal' END;",
       "opciones": [
         "not equal",

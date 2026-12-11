@@ -1,36 +1,37 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-23T22:00:00.000Z",
+  "publicar": "2026-12-28T18:00:00.000Z",
   "formato": "reel",
   "tema": "python",
   "lenguaje": "python",
+  "animacion": "generador",
   "escenas": [
     {
       "tipo": "portada",
       "titulo": "Same sum, twice. The second one is 0",
-      "segundos": 2.5
+      "segundos": 2.8
     },
     {
-      "titulo": "Try it",
+      "titulo": "The first `sum` takes every value out",
+      "segundos": 5.4
+    },
+    {
+      "titulo": "The second one finds nothing left",
+      "segundos": 3.6
+    },
+    {
+      "titulo": "No error, just a 0",
       "codigo": "squares = (n * n for n in range(4))\n\nprint(sum(squares))\nprint(sum(squares))",
       "salida": "14\n0",
-      "segundos": 6
-    },
-    {
-      "titulo": "A generator gives each value once",
-      "texto": "The first `sum` used them all. The second one found nothing left, and the sum of nothing is 0.",
-      "segundos": 5.5
+      "segundos": 5
     },
     {
       "titulo": "Need it twice? Use a list",
       "codigo": "squares = [n * n for n in range(4)]\n\nprint(sum(squares))\nprint(sum(squares))",
       "salida": "14\n14",
+      "texto": "Parentheses: once. Brackets: as many times as you want.",
       "segundos": 6
-    },
-    {
-      "titulo": "Parentheses: once. Brackets: as many times as you want.",
-      "segundos": 3.5
     }
   ],
-  "texto": "A generator doesn't store its values: it produces them one by one, and only once.\n\nThat saves memory with big data. But if you need to go through it twice, use a list.\n\nNo error, no warning. Just a 0.\n\n#python #programming #coding #learntocode #datascience"
+  "texto": "A Python generator can be used once. The second sum gives you 0, with no error and no warning.\n\nIt doesn't store its values: it produces them one by one.\n\nThat saves memory with big data. If you need to go through it twice, use a list.\n\nSend it to someone who is chasing a 0 right now.\n\n#python #pythontips #pythonprogramming #dataengineering #debugging"
 }

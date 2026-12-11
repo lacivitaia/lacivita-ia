@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "You called upper(). Did the name change?",
       "codigo": "name = \"ana\"\nname.upper()\nprint(name)",
       "opciones": [
         "ANA",

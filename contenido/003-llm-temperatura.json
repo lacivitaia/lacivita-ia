@@ -6,7 +6,8 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "What LLM temperature actually does"
+      "titulo": "Temperature 0 won't make an LLM truthful",
+      "dibujo": "favorita"
     },
     {
       "titulo": "The model scores every option",
@@ -80,5 +81,5 @@
       "texto": "It only means more predictable.\n\nIf the favorite token is wrong, a low temperature will give you that mistake nearly every time."
     }
   ],
-  "texto": "Temperature divides the model's scores before they become probabilities. Low: the favorite almost always wins. High: the odds spread across more options.\n\nWhat it doesn't do is make the answer more true.\n\nThe numbers are a simplified example with three tokens scored 3, 2 and 1.\n\n#llm #ai #artificialintelligence #machinelearning #datascience"
+  "texto": "LLM temperature doesn't control how true the answer is. It controls something else.\n\nIt divides the model's scores before they become probabilities. Low: the favorite almost always wins. High: the odds spread across more options.\n\nA wrong favorite is still wrong at temperature 0.\n\nThe numbers are a simplified example with three tokens scored 3, 2 and 1.\n\nSend this to someone who sets it to 0 and stops checking.\n\n#llm #generativeai #promptengineering #aiengineering #machinelearning"
 }

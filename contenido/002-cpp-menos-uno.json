@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-25T22:00:00.000Z",
+  "publicar": "2026-12-21T22:00:00.000Z",
   "formato": "post",
   "tema": "cpp",
   "lenguaje": "cpp",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "In C++, -1 can be greater than 3"
+      "titulo": "In C++, -1 can be greater than 3",
+      "dibujo": "menosUno"
     },
     {
       "titulo": "The broken comparison",
@@ -29,5 +30,5 @@
       "texto": "Compile with `-Wall -Wextra`.\n\nGCC flags this comparison with the `-Wsign-compare` warning."
     }
   ],
-  "texto": "Comparing an int with v.size() mixes signed and unsigned. C++ converts -1 to unsigned and it ends up huge.\n\nTwo ways to avoid it: std::ssize (C++20), and always compiling with -Wall -Wextra.\n\nSave it for the day an if makes no sense.\n\n#cpp #cplusplus #programming #coding #softwareengineering"
+  "texto": "A C++ signed vs unsigned comparison can say that -1 is greater than 3, and your program keeps running.\n\nWhen you compare an int with v.size(), C++ converts the -1 to unsigned and it ends up huge.\n\nTwo ways to avoid it: std::ssize (C++20), and always compiling with -Wall -Wextra.\n\nSave it for the day an if makes no sense.\n\n#cpp #cplusplus #cppprogramming #moderncpp #debugging"
 }

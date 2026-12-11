@@ -1,38 +1,37 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-15T22:00:00.000Z",
+  "publicar": "2026-12-31T18:00:00.000Z",
   "formato": "reel",
   "tema": "python",
   "lenguaje": "python",
+  "animacion": "ordenar",
   "escenas": [
     {
       "tipo": "portada",
       "titulo": "You sorted your list and got None",
-      "segundos": 2.5
+      "segundos": 2.8
     },
     {
-      "titulo": "Try it",
-      "codigo": "nums = [3, 1, 2]\nnums = nums.sort()\nprint(nums)",
+      "titulo": "`sort()` moves the items of your own list",
+      "segundos": 5.2
+    },
+    {
+      "titulo": "Then it returns `None`, and you saved that",
+      "segundos": 3.8
+    },
+    {
+      "titulo": "This loses the list",
+      "codigo": "nums = [5, 2, 4, 1, 3]\nnums = nums.sort()\nprint(nums)",
       "salida": "None",
-      "segundos": 5
-    },
-    {
-      "titulo": "`sort()` works on the list itself",
-      "texto": "It changes the list you already have and returns `None`. Then you saved that `None` on top of your list.",
-      "segundos": 5.5
-    },
-    {
-      "titulo": "Don't assign it",
-      "codigo": "nums = [3, 1, 2]\nnums.sort()\nprint(nums)",
-      "salida": "[1, 2, 3]",
       "segundos": 4.5
     },
     {
-      "titulo": "Want a new list? `sorted`",
-      "codigo": "nums = [3, 1, 2]\nprint(sorted(nums))\nprint(nums)",
-      "salida": "[1, 2, 3]\n[3, 1, 2]",
+      "titulo": "Just don't assign it",
+      "codigo": "nums = [5, 2, 4, 1, 3]\nnums.sort()\nprint(nums)",
+      "salida": "[1, 2, 3, 4, 5]",
+      "texto": "Want a new list instead? Use `sorted(nums)`.",
       "segundos": 5.5
     }
   ],
-  "texto": "list.sort() changes the list and returns None. sorted() leaves it alone and gives you a new one.\n\nSame story with append, reverse and extend: they return None too.\n\n#python #programming #coding #learntocode #pythontips"
+  "texto": "Python sort() vs sorted(): one of them leaves you with None instead of your list.\n\nlist.sort() changes the list and returns None. sorted() leaves it alone and gives you a new one.\n\nSame story with append, reverse and extend: they return None too.\n\nSave it for your next \"NoneType\" error.\n\n#python #pythontips #learnpython #pythonprogramming #debugging"
 }

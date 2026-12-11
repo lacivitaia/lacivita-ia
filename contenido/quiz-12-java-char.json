@@ -7,7 +7,7 @@
   "lenguaje": "java",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "A letter plus 1. What does Java print?",
       "codigo": "System.out.println('a' + 1);",
       "opciones": [
         "a1",

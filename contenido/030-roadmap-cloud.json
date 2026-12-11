@@ -1,12 +1,13 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-30T22:00:00.000Z",
+  "publicar": "2026-12-16T22:00:00.000Z",
   "formato": "post",
   "tema": "cloud",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Cloud roadmap: 9 steps, in order"
+      "titulo": "Cloud roadmap:\n9 steps, in order",
+      "dibujo": "subida"
     },
     {
       "titulo": "Before the cloud",
@@ -78,5 +79,5 @@
       ]
     }
   ],
-  "texto": "The examples use AWS names, but the order works for Azure and Google Cloud too.\n\nOne possible path. If you can delete your project and rebuild it from code, you understood it.\n\nSave it. Which cloud are you learning?\n\n#cloud #aws #azure #devops #roadmap"
+  "texto": "A cloud engineer roadmap in 9 steps that starts before the cloud.\n\nThe examples use AWS names, but the order works for Azure and Google Cloud too. It is one possible path.\n\nIf you can delete your project and rebuild it from code, you understood it.\n\nWhich cloud are you learning?\n\n#cloudengineer #cloudcomputing #aws #devops #cloudroadmap"
 }

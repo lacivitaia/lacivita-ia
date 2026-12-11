@@ -7,7 +7,7 @@
   "lenguaje": "sql",
   "laminas": [
     {
-      "titulo": "What does it return?",
+      "titulo": "UNION of two equal rows. How many are left?",
       "codigo": "SELECT COUNT(*) FROM (\n  SELECT 1 AS n UNION SELECT 1\n) AS t;",
       "opciones": [
         "1",

@@ -1,12 +1,13 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-19T22:00:00.000Z",
+  "publicar": "2026-12-20T22:00:00.000Z",
   "formato": "post",
   "tema": "data",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Data engineering roadmap in 9 steps"
+      "titulo": "Data engineering\nroadmap in 9 steps",
+      "dibujo": "circuito"
     },
     {
       "titulo": "Start with the daily tools",
@@ -81,5 +82,5 @@
       ]
     }
   ],
-  "texto": "You don't need Spark to start. You need SQL, Python and a pipeline that doesn't break when it runs twice.\n\nThis is one possible order. Adapt it to the job you want.\n\nSave it for later. What would you add?\n\n#dataengineering #sql #python #data #roadmap"
+  "texto": "A data engineering roadmap in 9 steps, and Spark is not the first one.\n\nTo start you need SQL, Python and a pipeline that doesn't break when it runs twice.\n\nThis is one possible order. Adapt it to the job you want.\n\nSave it and come back after each step.\n\n#dataengineering #dataengineer #sql #datapipeline #etl"
 }

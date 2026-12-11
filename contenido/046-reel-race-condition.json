@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-30T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "java",
+  "lenguaje": "java",
+  "animacion": "carrera",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "+1 and +1. The counter says 1",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Both threads read the same 0",
+      "segundos": 4.6
+    },
+    {
+      "titulo": "Both write 1",
+      "segundos": 4.4
+    },
+    {
+      "titulo": "In slow motion",
+      "codigo": "int count = 0;\nint a = count;  // thread A reads 0\nint b = count;  // thread B reads 0\ncount = a + 1;  // A writes 1\ncount = b + 1;  // B writes 1 too\nSystem.out.println(count);",
+      "salida": "1",
+      "texto": "In Java, `AtomicInteger` does the +1 in a single step.",
+      "segundos": 8.5
+    }
+  ],
+  "texto": "A race condition in Java: two threads add 1, and the counter ends up at 1.\n\ncount++ looks like one operation, but it reads, adds and writes. If two threads read before either one writes, one update is lost.\n\nThe code plays that order by hand, in a single thread, so you can follow it. With real threads it happens only sometimes, which makes it harder to find.\n\nAtomicInteger or a lock fixes it.\n\nHave you ever had to hunt one down?\n\n#java #multithreading #concurrency #racecondition #backenddevelopment"
+}

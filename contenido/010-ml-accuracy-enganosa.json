@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-22T22:00:00.000Z",
+  "publicar": "2026-12-15T22:00:00.000Z",
   "formato": "post",
   "tema": "ml",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "99% accuracy and it catches nothing"
+      "titulo": "99% accuracy and it catches nothing",
+      "dibujo": "laQueSeEscapa"
     },
     {
       "titulo": "A model that always says \"no\"",
@@ -31,5 +32,5 @@
       "texto": "Before celebrating a number, check what you get by always answering the most common class.\n\nIf it ties with your model, yours hasn't learned anything useful."
     }
   ],
-  "texto": "With imbalanced classes, accuracy is misleading: always answering the most common class is enough to score high.\n\nLook at precision and recall, and always compare with a baseline.\n\nThe numbers are a made-up example to show the problem.\n\n#machinelearning #datascience #python #ai #data"
+  "texto": "A machine learning model with 99% accuracy can miss every single fraud.\n\nWith imbalanced classes, always giving the most common answer is enough to score high.\n\nLook at precision and recall, and always compare with a dumb baseline.\n\nThe numbers are a made-up example to show the problem.\n\nSave it for the next time someone shows you only the accuracy.\n\n#machinelearning #datascience #mlengineering #modelevaluation #dataanalytics"
 }

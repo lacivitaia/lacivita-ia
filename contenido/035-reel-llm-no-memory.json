@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-14T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "llm",
+  "lenguaje": "python",
+  "animacion": "chat",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "The model already forgot your last message",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "You send one message, it answers",
+      "segundos": 3.8
+    },
+    {
+      "titulo": "Next turn, the app sends everything again",
+      "segundos": 7.8
+    },
+    {
+      "titulo": "It adds up",
+      "codigo": "sent = 0\nfor turn in range(1, 11):\n    sent += 2 * turn - 1\nprint(sent)",
+      "salida": "100",
+      "texto": "10 questions, 100 messages sent to the model.",
+      "segundos": 6.5
+    }
+  ],
+  "texto": "LLM memory doesn't work the way the chat makes you think. The model keeps nothing between calls.\n\nIt feels continuous because the app sends the conversation again on every turn.\n\nThat is why long chats use more tokens, and why apps cut or summarize old messages. Some APIs store the history for you, but the model still has to receive it.\n\nSend it to someone who thinks the model remembers them.\n\n#llm #aiengineering #generativeai #contextwindow #promptengineering"
+}

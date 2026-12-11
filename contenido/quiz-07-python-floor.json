@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "-7 // 2 in Python. What does it print?",
       "codigo": "print(-7 // 2)",
       "opciones": [
         "-4",

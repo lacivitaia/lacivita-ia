@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-20T22:00:00.000Z",
+  "publicar": "2026-12-23T22:00:00.000Z",
   "formato": "post",
   "tema": "python",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Python rounds 2.5 down"
+      "titulo": "Python rounds 2.5 down",
+      "dibujo": "bajaAlDos"
     },
     {
       "titulo": "Try it",
@@ -32,5 +33,5 @@
       "texto": "With invoices or taxes, check which rule you have to follow."
     }
   ],
-  "texto": "Python's round() sends exact halves to the nearest even number. It's documented, and it avoids pushing your totals up.\n\nIf you need the rule you learned at school, use Decimal with ROUND_HALF_UP.\n\nDid you expect 3?\n\n#python #programming #coding #learntocode #datascience"
+  "texto": "Python round() turns 2.5 into 2. It isn't a bug.\n\nExact halves go to the nearest even number. It's documented, and it avoids pushing your totals up.\n\nIf you need the rule you learned at school, use Decimal with ROUND_HALF_UP.\n\nDid you expect 3?\n\n#python #pythontips #learnpython #pythonprogramming #datascience"
 }

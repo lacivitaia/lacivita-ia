@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { TINTA, BLANCO, TEMAS, USUARIO, FORMATOS } from './marca.mjs';
 
 export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -44,7 +45,7 @@ export function cuerpo(s, lenguaje) {
     s.texto ? `<p>${rico(s.texto)}</p>` : ''}${s.opciones ? `<ol>${s.opciones.map(o => `<li>${rico(o)}</li>`).join('')}</ol>` : ''}`;
 }
 
-const css = (tema, [w, h], formato) => `
+export const css = (tema, [w, h], formato) => `
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:${w}px;height:${h}px;background:${TEMAS[tema].color};color:${TINTA};font-family:Bahnschrift,sans-serif;overflow:hidden;position:relative}
 .marco{position:absolute;inset:0;display:flex;flex-direction:column;padding:${formato === 'post' ? '84px 90px' : '250px 90px 350px'}}
@@ -70,8 +71,23 @@ table{border-collapse:collapse;width:100%;font-size:40px;line-height:1.2}th{font
 const tira = (tema, derecha) => `<div class="tira"><span>${TEMAS[tema].nombre}</span><span>${derecha}</span></div>`;
 const pie = (izq, der = '') => `<div class="tira"><span>${izq}</span><span>${der}</span></div>`;
 
+// Portada de post con escena 3D abajo (src/animado/portadas.js). El título usa el tamaño más grande que entre en su espacio.
+const leer = f => readFileSync(new URL(f, import.meta.url), 'utf8');
+function portadaDibujada(pieza, s, [w, h]) {
+  return `<!doctype html><meta charset="utf-8"><style>${css(pieza.tema, [w, h], 'post')}
+canvas{position:absolute;inset:0}.centro{justify-content:flex-start;padding-top:50px}h1{line-height:.94}</style><canvas width="${w}" height="${h}"></canvas><div class="marco">${
+    tira(pieza.tema, `1/${pieza.laminas.length}`)}<div class="centro"><h1${s.titulo.includes('\n') ? ' style="white-space:nowrap"' : ''}>${rico(s.titulo)}</h1></div>${pie(USUARIO, 'Swipe')}</div><script>
+${leer('animado/motor.js')}
+${leer('animado/portadas.js')}
+const ctx = document.querySelector('canvas').getContext('2d'), m = crearMotor(ctx, '${TEMAS[pieza.tema].color}'), h1 = document.querySelector('h1');
+ctx.translate(0, -SUBE); m.empezar(); DIBUJOS['${s.dibujo}'](m); m.terminar();
+for (let px = 190; px > 90; px -= 4) { h1.style.fontSize = px + 'px'; if (h1.offsetHeight <= 430 && h1.scrollWidth <= h1.clientWidth) break; }
+</script>`;
+}
+
 export function pagina(pieza, i) {
   const l = pieza.laminas, tam = FORMATOS[pieza.formato], s = l[i];
+  if (s.dibujo) return portadaDibujada(pieza, s, tam);
   return `<!doctype html><meta charset="utf-8"><style>${css(pieza.tema, tam, pieza.formato)}</style><div class="marco">${
     pieza.serie === 'quiz' ? pie('Daily quiz', TEMAS[pieza.tema].nombre) : tira(pieza.tema, l.length > 1 ? `${i + 1}/${l.length}` : '')}<div class="centro">${cuerpo(s, pieza.lenguaje)}</div>${
     pie(USUARIO, l.length > 1 && i < l.length - 1 ? (pieza.formato === 'historia' ? 'Tap for the answer' : 'Swipe') : '')}</div>`;

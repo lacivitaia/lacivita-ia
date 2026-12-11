@@ -1,0 +1,33 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-13T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "python",
+  "lenguaje": "python",
+  "animacion": "casilleros",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "Python is opening every box",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "`x in my_list` checks them one by one",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "`x in my_set` goes straight to the spot",
+      "segundos": 5
+    },
+    {
+      "titulo": "Count the looks",
+      "px": 84,
+      "previo": "class Box:\n    looks = 0\n    def __init__(self, n): self.n = n\n    def __hash__(self): return hash(self.n)\n    def __eq__(self, other):\n        Box.looks += 1\n        return self.n == other.n\nboxes = [Box(n) for n in range(100)]\n",
+      "codigo": "for group in [list(boxes), set(boxes)]:\n    Box.looks = 0\n    Box(99) in group\n    print(Box.looks)",
+      "salida": "100\n1",
+      "texto": "Checking often? Build the set once.",
+      "segundos": 7
+    }
+  ],
+  "texto": "Python list vs set: the same question took 100 looks in one and 1 in the other.\n\nA list has no idea where things are, so \"in\" compares items one by one. A set uses the hash of the value to know where to look.\n\nIn the test, Box is a small class that counts every comparison. There are 100 items, and the one we want is last.\n\nItems in a set must be hashable, and collisions can add a few extra looks.\n\nSend it to someone with a slow loop.\n\n#python #pythontips #datastructures #pythonprogramming #codingtips"
+}

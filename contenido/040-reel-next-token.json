@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-26T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "llm",
+  "lenguaje": "python",
+  "animacion": "tokens",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "An LLM writes one token at a time",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "It scores the options and picks one",
+      "segundos": 4.6
+    },
+    {
+      "titulo": "Adds it to the text, and starts again",
+      "segundos": 7
+    },
+    {
+      "titulo": "The loop, as a toy",
+      "codigo": "after = {\"the\": \"cat\", \"cat\": \"sat\",\n         \"sat\": \"down\"}\ntext = [\"the\"]\nwhile text[-1] in after:\n    text.append(after[text[-1]])\nprint(\" \".join(text))",
+      "salida": "the cat sat down",
+      "texto": "A real model looks at the whole text, not only the last word.",
+      "segundos": 8
+    }
+  ],
+  "texto": "How does an LLM write? One token at a time, before the rest of the sentence exists.\n\nIt gives every possible next token a score, picks one, adds it to the text and runs again with the longer text. That is why answers appear piece by piece.\n\nThe percentages are made up to show the idea, and each word counts as one token here. Real tokens can be parts of words.\n\nSend it to someone who asks you how chatbots work.\n\n#llm #generativeai #howaiworks #machinelearning #naturallanguageprocessing"
+}

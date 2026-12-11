@@ -6,7 +6,8 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Python roadmap: 9 steps, in order"
+      "titulo": "Python roadmap:\n9 steps, in order",
+      "dibujo": "escalera"
     },
     {
       "titulo": "First, small programs",
@@ -99,5 +100,5 @@
       ]
     }
   ],
-  "texto": "One possible order, not the only one. The important part is building something before moving on.\n\nDon't wait until you finish all the steps to start a project: a small one after step 3 shows you what you didn't understand yet.\n\nSave it and tell me: which step are you on?\n\n#python #learntocode #programming #roadmap #coding"
+  "texto": "A Python roadmap for beginners in 9 steps. The mistake is waiting until step 9 to build something.\n\nA small project after step 3 shows you what you didn't understand yet.\n\nThis is one possible order, not the only one.\n\nWhich step are you on?\n\n#python #learnpython #pythonroadmap #learntocode #pythonforbeginners"
 }

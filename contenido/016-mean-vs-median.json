@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-29T22:00:00.000Z",
+  "publicar": "2026-12-25T22:00:00.000Z",
   "formato": "post",
   "tema": "data",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "The average salary nobody earns"
+      "titulo": "The average salary\nnobody earns",
+      "dibujo": "promedio"
     },
     {
       "titulo": "Five people, one boss",
@@ -24,5 +25,5 @@
       "texto": "If mean and median are far apart, your data is probably skewed or has outliers.\n\nPlot it before you report a single number."
     }
   ],
-  "texto": "Salaries, house prices, response times: a few huge values can move the mean a lot and barely touch the median.\n\nThe numbers are a made-up example.\n\nWhich one does your team report?\n\n#statistics #datascience #data #python #dataanalytics"
+  "texto": "Mean vs median: one big salary is enough to create an average that nobody earns.\n\nSalaries, house prices, response times: a few huge values can move the mean a lot and barely touch the median.\n\nThe numbers are a made-up example.\n\nWhich one does your team report?\n\n#statistics #dataanalytics #datascience #dataanalyst #dataliteracy"
 }

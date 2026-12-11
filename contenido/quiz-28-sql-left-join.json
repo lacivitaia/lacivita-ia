@@ -7,7 +7,7 @@
   "lenguaje": "sql",
   "laminas": [
     {
-      "titulo": "What does it return?",
+      "titulo": "A LEFT JOIN keeps every user, right?",
       "codigo": "SELECT COUNT(*)\nFROM users u\nLEFT JOIN orders o ON o.user_id = u.id\nWHERE o.total > 10;",
       "texto": "Two users. Only one has an order, for 50.",
       "opciones": [

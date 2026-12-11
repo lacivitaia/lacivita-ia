@@ -1,0 +1,35 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-12T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "ml",
+  "lenguaje": "python",
+  "animacion": "valle",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "This model gets worse with every step",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "The goal: roll down to the lowest error",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Tiny steps barely move",
+      "segundos": 5
+    },
+    {
+      "titulo": "Huge steps jump over the bottom",
+      "segundos": 4.6
+    },
+    {
+      "titulo": "Only one number changed",
+      "codigo": "for lr in [0.01, 0.1, 1.1]:\n    x = 4\n    for step in range(20):\n        x = x - lr * 2 * x\n    print(lr, round(x, 2))",
+      "salida": "0.01 2.67\n0.1 0.05\n1.1 153.35",
+      "texto": "The bottom is at 0.",
+      "segundos": 7.5
+    }
+  ],
+  "texto": "Gradient descent with the learning rate too high: every step makes the model worse.\n\nThis is the simplest valley there is: y = x². Same start, 20 steps. With 0.1 it ends next to the bottom. With 1.1 it lands further away every time.\n\nReal models have millions of dimensions, but a loss that keeps going up is still a good reason to try a smaller learning rate.\n\nSave it for the next time your loss goes up.\n\n#gradientdescent #machinelearning #deeplearning #neuralnetworks #datascience"
+}

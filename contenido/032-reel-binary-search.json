@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-15T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "java",
+  "lenguaje": "java",
+  "animacion": "mitades",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "1,000,000 numbers. Find one in 20 looks",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Look at the middle. Throw away half",
+      "segundos": 5
+    },
+    {
+      "titulo": "Then do it again",
+      "segundos": 7.5
+    },
+    {
+      "titulo": "That is binary search",
+      "codigo": "int left = 1_000_000, looks = 0;\nwhile (left > 0) {\n    left /= 2;\n    looks++;\n}\nSystem.out.println(looks);",
+      "salida": "20",
+      "texto": "The catch: your data has to be sorted.",
+      "segundos": 7
+    }
+  ],
+  "texto": "Binary search finds one number in 1,000,000 with 20 looks at most.\n\nChecking one by one can take 1,000,000. The trick is throwing away half of the list each time.\n\nIt only works on sorted data. In Java you already have it: Arrays.binarySearch.\n\nSave it for your next coding interview.\n\n#binarysearch #algorithms #java #datastructures #codinginterview"
+}

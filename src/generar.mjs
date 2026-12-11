@@ -7,6 +7,8 @@ import { FORMATOS } from './marca.mjs';
 import { pagina, paginaReel } from './plantillas.mjs';
 import { abrir, cargar } from './navegador.mjs';
 import { leerPiezas } from './piezas.mjs';
+import { paginaAnimada } from './animado/pagina.mjs';
+import { pista } from './animado/sonido.mjs';
 
 const FPS = 30, HZ = 44100;
 
@@ -25,6 +27,30 @@ function pistaTeclas(tiempos, dur) {
   return pcm;
 }
 
+// crf 24: jsDelivr no sirve repositorios de más de 150 MB, y los videos quedan en el repositorio.
+// Video a partir de los cuadros que llegan por stdin y la pista de sonido
+function codificar(dir, dur) {
+  return spawn(ffmpeg.path, ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${dir}/teclas.wav`,
+    '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-crf', '24', '-preset', 'slow', '-g', '60', '-flags', '+cgop',
+    '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-movflags', '+faststart', '-use_editlist', '0', '-t', dur, `${dir}/reel.mp4`].map(String), { stdio: ['pipe', 'inherit', 'inherit'] });
+}
+
+// Reel animado: la página sabe dibujarse en cualquier instante
+async function reelAnimado(nav, p, dir) {
+  const pag = await cargar(nav, paginaAnimada(p), FORMATOS.reel);
+  await pag.evaluate(() => document.fonts.ready);
+  const { sonidos, total } = await pag.evaluate(() => window.datos);
+  writeFileSync(`${dir}/teclas.wav`, pista(sonidos, total));
+  const ff = codificar(dir, total), fin = once(ff, 'close');
+  for (let f = 0; f < Math.round(total * FPS); f++) {
+    await pag.evaluate(t => window.cuadro(t), f / FPS);
+    if (!ff.stdin.write(await pag.screenshot({ type: 'jpeg', quality: 95 }))) await once(ff.stdin, 'drain');
+  }
+  ff.stdin.end();
+  const [cod] = await fin; if (cod) throw new Error('ffmpeg falló: ' + cod);
+  await pag.close();
+}
+
 async function reel(nav, p, dir) {
   const pag = await cargar(nav, paginaReel(p), FORMATOS.reel);
   const largos = await pag.evaluate(() => [...document.querySelectorAll('.escena')].map(e => e.querySelectorAll('.src i').length));
@@ -35,9 +61,7 @@ async function reel(nav, p, dir) {
     t0 = e.fin; return e;
   });
   writeFileSync(`${dir}/teclas.wav`, pistaTeclas(clicks, t0));
-  const ff = spawn(ffmpeg.path, ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${dir}/teclas.wav`,
-    '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-crf', '18', '-preset', 'medium', '-g', '60', '-flags', '+cgop',
-    '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-movflags', '+faststart', '-use_editlist', '0', '-t', t0, `${dir}/reel.mp4`].map(String), { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = codificar(dir, t0);
   const fin = once(ff, 'close');
   let previo = '', img;
   for (let f = 0; f < Math.round(t0 * FPS); f++) {
@@ -67,7 +91,7 @@ const nav = await abrir();
 let errores = 0;
 for (const p of leerPiezas(process.argv[2])) try {
   const dir = `salida/${p.id}`; mkdirSync(dir, { recursive: true });
-  if (p.formato === 'reel') { await reel(nav, p, dir); rmSync(`${dir}/teclas.wav`); }
+  if (p.formato === 'reel') { await (p.animacion ? reelAnimado : reel)(nav, p, dir); rmSync(`${dir}/teclas.wav`); }
   else for (let i = 0; i < p.laminas.length; i++) {
     const pag = await cargar(nav, pagina(p, i), FORMATOS[p.formato]);
     await pag.screenshot({ path: `${dir}/${i + 1}.jpg`, type: 'jpeg', quality: 93 });

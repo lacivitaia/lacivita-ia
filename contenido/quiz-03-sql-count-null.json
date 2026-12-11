@@ -7,7 +7,7 @@
   "lenguaje": "sql",
   "laminas": [
     {
-      "titulo": "What does it return?",
+      "titulo": "3 rows, one NULL. What does it count?",
       "codigo": "CREATE TABLE t (x INT);\nINSERT INTO t VALUES (7), (NULL), (9);\nSELECT COUNT(x) FROM t;",
       "opciones": [
         "2",

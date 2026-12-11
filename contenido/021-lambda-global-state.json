@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-27T22:00:00.000Z",
+  "publicar": "2026-12-26T22:00:00.000Z",
   "formato": "post",
   "tema": "cloud",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Your Lambda can remember the last user"
+      "titulo": "Your Lambda can remember the last user",
+      "dibujo": "carritoAjeno"
     },
     {
       "titulo": "Two calls, one cart",
@@ -29,5 +30,5 @@
       "texto": "SDK clients and database connections. Creating them once makes later calls faster.\n\nUser data, never."
     }
   ],
-  "texto": "AWS Lambda can reuse the same execution environment for several calls, so global variables may survive from one to the next.\n\nGreat for connections. Dangerous for user data.\n\nThe example runs both calls in the same Python process, to show what happens when the environment is reused.\n\n#aws #lambda #serverless #python #cloud"
+  "texto": "AWS Lambda global variables can carry one user's data into the next user's call.\n\nLambda can reuse the same execution environment for several calls, so what you keep outside the handler may survive.\n\nGreat for connections. Dangerous for user data.\n\nThe example runs both calls in the same Python process, to show what happens when the environment is reused.\n\nSend it to whoever wrote your last Lambda.\n\n#awslambda #serverless #aws #python #cloudsecurity"
 }

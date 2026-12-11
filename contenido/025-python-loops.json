@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-31T22:00:00.000Z",
+  "publicar": "2026-12-27T22:00:00.000Z",
   "formato": "post",
   "tema": "python",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "4 loops Python already wrote for you"
+      "titulo": "4 loops Python\nalready wrote\nfor you",
+      "dibujo": "aros"
     },
     {
       "titulo": "Need the position? `enumerate`",
@@ -32,5 +33,5 @@
       "texto": "`all` asks if every one of them passes."
     }
   ],
-  "texto": "enumerate, zip, Counter and any. All of them come with Python.\n\nLess code to write, and the name already says what the loop does.\n\nSave it for your next script. Which one do you use the most?\n\n#python #programming #coding #learntocode #pythontips"
+  "texto": "Python loops you can stop writing by hand: four of them already come with the language.\n\nenumerate, zip, Counter and any. Less code to write, and the name already says what the loop does.\n\nWhich one do you use the most?\n\n#python #pythontips #pythonprogramming #learnpython #cleancode"
 }

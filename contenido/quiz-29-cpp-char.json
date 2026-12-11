@@ -7,7 +7,7 @@
   "lenguaje": "cpp",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "'A' + 2 in C++. What does it print?",
       "codigo": "char c = 'A' + 2;\ncout << c;",
       "opciones": [
         "67",

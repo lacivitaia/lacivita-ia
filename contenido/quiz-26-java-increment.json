@@ -7,7 +7,7 @@
   "lenguaje": "java",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "i = i++ in Java. What does it print?",
       "codigo": "int i = 5;\ni = i++;\nSystem.out.println(i);",
       "opciones": [
         "5",

@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-18T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "data",
+  "lenguaje": "python",
+  "animacion": "galton",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "Random balls.\nWatch the pile",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "8 bounces, left or right, 50/50",
+      "segundos": 5
+    },
+    {
+      "titulo": "Nobody planned this shape",
+      "segundos": 6.5
+    },
+    {
+      "titulo": "Count the paths to each slot",
+      "codigo": "from math import comb\n\nprint([comb(8, k) for k in range(9)])",
+      "salida": "[1, 8, 28, 56, 70, 56, 28, 8, 1]",
+      "texto": "Only 1 path reaches each edge. 70 reach the middle.",
+      "segundos": 7
+    }
+  ],
+  "texto": "A Galton board turns random bounces into the same shape, and nobody planned it.\n\nEach ball bounces left or right 8 times, with the same chance each time.\n\nThere is one way to go left every time, and 70 ways to mix 4 lefts and 4 rights. So the middle fills up and the edges stay almost empty. Add more rows and the shape gets closer to the bell curve.\n\nSend it to someone who likes watching things fall into place.\n\n#galtonboard #statistics #probability #normaldistribution #datascience"
+}

@@ -1,32 +1,36 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-18T22:00:00.000Z",
+  "publicar": "2026-12-22T18:00:00.000Z",
   "formato": "reel",
   "tema": "java",
   "lenguaje": "java",
+  "animacion": "enteros",
   "escenas": [
     {
       "tipo": "portada",
-      "titulo": "Two Java Integers: both 128, not equal",
-      "segundos": 3
+      "titulo": "Two Java Integers: both 128, not equal",
+      "segundos": 2.8
     },
     {
-      "titulo": "What does it print?",
+      "titulo": "127: both names get the same object",
+      "segundos": 4.5
+    },
+    {
+      "titulo": "128: two different objects",
+      "segundos": 4.2
+    },
+    {
+      "titulo": "`==` compares objects, not values",
       "codigo": "Integer a = 127, b = 127;\nInteger c = 128, d = 128;\n\nSystem.out.println(a == b);\nSystem.out.println(c == d);",
       "salida": "true\nfalse",
-      "segundos": 7.5
-    },
-    {
-      "titulo": "Java caches Integers from -128 to 127",
-      "texto": "Outside that range it creates separate objects. And `==` compares objects, not values.",
-      "segundos": 5.5
+      "segundos": 6
     },
     {
       "titulo": "Compare with equals",
       "codigo": "Integer c = 128, d = 128;\n\nSystem.out.println(c.equals(d));",
       "salida": "true",
-      "segundos": 5
+      "segundos": 4.5
     }
   ],
-  "texto": "Java reuses Integer objects between -128 and 127. Outside that range, by default, each one is a new object, and == compares references.\n\nTo compare values: equals.\n\n#java #programming #coding #backend #softwareengineering"
+  "texto": "Java Integer comparison with == works for 127 and fails for 128. Same code, same type.\n\nJava reuses Integer objects between -128 and 127. Outside that range, by default, each one is a new object, and == compares references.\n\nTo compare values, use equals.\n\nSend it to the person who reviews your Java code.\n\n#java #javaprogramming #javadeveloper #backenddevelopment #codingtips"
 }

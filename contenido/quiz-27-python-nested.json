@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "You changed one row. What does Python print?",
       "codigo": "grid = [[0]] * 2\ngrid[0].append(1)\nprint(grid)",
       "opciones": [
         "[[0, 1], [0]]",

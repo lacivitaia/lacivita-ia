@@ -1,13 +1,14 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-16T22:00:00.000Z",
+  "publicar": "2026-12-13T22:00:00.000Z",
   "formato": "post",
   "tema": "cloud",
   "lenguaje": "python",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "S3 has no folders"
+      "titulo": "S3 has no folders",
+      "dibujo": "carpeta"
     },
     {
       "titulo": "But you can see them",
@@ -31,5 +32,5 @@
       "texto": "You can't just rename a folder. Every object has to be copied to a new key, and the old one deleted.\n\nChoose your prefixes before you upload a million files."
     }
   ],
-  "texto": "General purpose buckets in Amazon S3 have a flat structure. The folders you see in the console are prefixes shared by several keys.\n\nIt sounds like a detail until you need to rename one with a million objects inside.\n\nHow do you organize your buckets?\n\n#aws #s3 #cloud #cloudcomputing #dataengineering"
+  "texto": "Amazon S3 has no folders, even though the console shows them to you.\n\nGeneral purpose buckets have a flat structure. What looks like a folder is a prefix shared by several keys.\n\nIt sounds like a detail until you need to rename one with a million objects inside.\n\nHow do you organize your buckets?\n\n#aws #amazons3 #cloudcomputing #dataengineering #awscloud"
 }

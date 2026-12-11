@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-25T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "animacion": "mudanza",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "17 numbers. This vector moved 5 times",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "When it runs out of space, it gets a bigger place",
+      "segundos": 5
+    },
+    {
+      "titulo": "And takes everything with it",
+      "segundos": 6.5
+    },
+    {
+      "titulo": "Watch the capacity",
+      "codigo": "vector<int> v;\nsize_t space = 0;\nfor (int i = 0; i < 17; i++) {\n    v.push_back(i);\n    if (v.capacity() != space)\n        cout << (space = v.capacity()) << \" \";\n}",
+      "salida": "1 2 4 8 16 32",
+      "texto": "Know the size? `v.reserve(17)` avoids the moves.",
+      "segundos": 7.5
+    }
+  ],
+  "texto": "A C++ vector moves all its items when it runs out of space. This one did it 5 times for 17 numbers.\n\nIt keeps its items together in memory. When there is no room left, it asks for a bigger block and moves every item there.\n\nGCC doubles the space each time. Other compilers can grow it differently.\n\nIf you know how many items are coming, call reserve first.\n\nSave it for your next slow loop.\n\n#cpp #cplusplus #cppprogramming #datastructures #performance"
+}

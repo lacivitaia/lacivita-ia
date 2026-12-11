@@ -3,6 +3,7 @@ import http from 'node:http';
 import { createReadStream, readFileSync, statSync } from 'node:fs';
 import { leerPiezas, archivos } from './piezas.mjs';
 import { esc } from './plantillas.mjs';
+import { calendario } from './calendario.mjs';
 
 function pagina() {
   const todas = leerPiezas().map(p => ({ id: p.id, formato: p.formato, estado: p.estado, texto: p.texto || '', archivos: archivos(p) }));
@@ -36,7 +37,7 @@ D.onkeydown=e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowRight')mov
 http.createServer((q, r) => {
   const ruta = decodeURIComponent(new URL(q.url, 'http://x').pathname).slice(1);
   try {
-    if (!ruta) { r.setHeader('Content-Type', 'text/html; charset=utf-8'); return r.end(pagina()); }
+    if (!ruta || ruta === 'calendario') { r.setHeader('Content-Type', 'text/html; charset=utf-8'); return r.end(ruta ? calendario() : pagina()); }
     if (!/^(salida|perfil)\/[\w/-]+\.(jpg|mp4)$/.test(ruta)) throw 0;
     const { size } = statSync(ruta), rango = q.headers.range?.match(/bytes=(\d+)-(\d*)/);
     const ini = rango ? +rango[1] : 0, fin = rango && rango[2] ? Math.min(+rango[2], size - 1) : size - 1;

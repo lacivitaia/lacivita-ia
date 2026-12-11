@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-29T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "cloud",
+  "lenguaje": "python",
+  "animacion": "reintentos",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "The server was recovering. Then everyone retried",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Same wait for all: they come back together",
+      "segundos": 5.2
+    },
+    {
+      "titulo": "A random wait spreads them out",
+      "segundos": 5.2
+    },
+    {
+      "titulo": "Wait longer, and add some luck",
+      "codigo": "from random import seed, uniform\nseed(1)\n\nfor n in range(4):\n    wait = uniform(0, 2 ** n)\n    print(f\"try {n + 1}: up to {2 ** n}s ->\",\n          round(wait, 1))",
+      "salida": "try 1: up to 1s -> 0.1\ntry 2: up to 2s -> 1.7\ntry 3: up to 4s -> 3.1\ntry 4: up to 8s -> 2.0",
+      "texto": "Exponential backoff with jitter.",
+      "segundos": 8
+    }
+  ],
+  "texto": "Retries with exponential backoff can still knock a server down if every client waits the same time.\n\nIf they all wait 1, 2 and 4 seconds, they all hit the server again at the same moment.\n\nJitter adds randomness to the wait, so the same retries arrive spread out. Many cloud SDKs already do it: check yours before writing your own loop.\n\nThe video simulates 60 clients, sped up.\n\nSend it to whoever writes the retry loops on your team.\n\n#systemdesign #distributedsystems #backenddevelopment #cloudcomputing #sre"
+}

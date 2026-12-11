@@ -1,12 +1,13 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-24T22:00:00.000Z",
+  "publicar": "2026-12-22T22:00:00.000Z",
   "formato": "post",
   "tema": "cloud",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "AWS and Azure: same idea, different name"
+      "titulo": "AWS and Azure: same idea, different name",
+      "dibujo": "gemelos"
     },
     {
       "titulo": "Running code",
@@ -88,5 +89,5 @@
       "texto": "Similar doesn't mean identical. Limits, prices and defaults change.\n\nBut once you know why a private network exists, the second cloud is easier to learn."
     }
   ],
-  "texto": "Nine services you'll meet on both clouds, side by side.\n\nThey are close equivalents, not exact copies: check the docs before you move something from one to the other.\n\nSave it. Which one do you use?\n\n#aws #azure #cloud #cloudcomputing #devops"
+  "texto": "AWS vs Azure services: nine you'll meet on both clouds, side by side.\n\nThey are close equivalents, not exact copies. Check the docs before you move something from one to the other.\n\nSave it for the day you have to switch.\n\n#aws #azure #cloudcomputing #cloudengineer #awsvsazure"
 }

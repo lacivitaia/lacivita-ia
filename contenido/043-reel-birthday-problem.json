@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-27T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "data",
+  "lenguaje": "python",
+  "animacion": "cumples",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "23 people. Do two share a birthday?",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Drop them on the calendar, one by one",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "More likely than not",
+      "segundos": 4
+    },
+    {
+      "titulo": "Do the math",
+      "codigo": "p = 1\nfor i in range(23):\n    p *= (365 - i) / 365\n\nprint(round(1 - p, 3))",
+      "salida": "0.507",
+      "texto": "23 people make 253 pairs. Any of them can match.",
+      "segundos": 7.5
+    }
+  ],
+  "texto": "The birthday problem: 23 people are enough for a 50.7% chance that two share a birthday.\n\nIt sounds wrong because we think about our own birthday, not about all 253 pairs.\n\nThe same idea explains why short random IDs collide sooner than you expect.\n\nThe math assumes 365 equally likely days. The video shows one random run that matched at person 23.\n\nSend it to a group with 23 people or more.\n\n#birthdayparadox #probability #statistics #datascience #mathfacts"
+}

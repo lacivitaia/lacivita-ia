@@ -1,12 +1,13 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-21T22:00:00.000Z",
+  "publicar": "2026-12-19T22:00:00.000Z",
   "formato": "post",
   "tema": "cloud",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Two servers, one point of failure"
+      "titulo": "Two servers, one point of failure",
+      "dibujo": "unSoloApoyo"
     },
     {
       "titulo": "Both are in the same zone",
@@ -25,5 +26,5 @@
       "texto": "Two web servers in two zones still go down together if they share one database in a single zone.\n\nFollow the whole path of a request and look for the part that exists only once."
     }
   ],
-  "texto": "Having two of something doesn't help if both depend on the same thing.\n\nRegion: a geographic area. Availability Zone: one or more separate data centers inside it.\n\nSave this for your next architecture diagram.\n\n#aws #cloud #cloudcomputing #devops #softwarearchitecture"
+  "texto": "AWS Availability Zones: two servers in the same one can go down together.\n\nHaving two of something doesn't help if both depend on the same thing.\n\nRegion: a geographic area. Availability Zone: one or more separate data centers inside it.\n\nSave this for your next architecture diagram.\n\n#aws #cloudarchitecture #highavailability #systemdesign #devops"
 }

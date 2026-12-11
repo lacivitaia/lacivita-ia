@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-24T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "ml",
+  "lenguaje": "python",
+  "animacion": "grupos",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "Nobody labeled these points. It finds 3 groups",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Each point joins the closest center",
+      "segundos": 4.6
+    },
+    {
+      "titulo": "Centers move to the middle. Repeat",
+      "segundos": 7.5
+    },
+    {
+      "titulo": "The same idea with 6 numbers",
+      "codigo": "nums, a, b = [1, 2, 3, 10, 11, 12], 1, 2\nfor _ in range(5):\n    A = [n for n in nums if abs(n-a) < abs(n-b)]\n    B = [n for n in nums if n not in A]\n    a, b = sum(A) / len(A), sum(B) / len(B)\nprint(a, b)",
+      "salida": "2.0 11.0",
+      "texto": "It is called k-means. You choose how many groups.",
+      "segundos": 9
+    }
+  ],
+  "texto": "K-means clustering finds groups in data that nobody labeled, with two steps on repeat.\n\nAssign each point to its closest center, then move each center to the average of its points. It stops when nothing changes.\n\nIt doesn't know how many groups there are: you tell it. And a bad starting point can give you worse groups, so libraries usually try several.\n\nThe points are generated for this example.\n\nSave it for your next clustering project.\n\n#kmeans #clustering #machinelearning #unsupervisedlearning #datascience"
+}

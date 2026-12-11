@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "1 and True as keys. What is in the dict?",
       "codigo": "d = {1: \"a\", True: \"b\"}\nprint(d)",
       "opciones": [
         "{1: 'a', True: 'b'}",

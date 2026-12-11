@@ -1,12 +1,13 @@
 {
   "estado": "aprobado",
-  "publicar": "2026-12-26T22:00:00.000Z",
+  "publicar": "2026-12-24T22:00:00.000Z",
   "formato": "post",
   "tema": "ia",
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "AI engineer roadmap in 9 steps"
+      "titulo": "AI engineer\nroadmap in 9 steps",
+      "dibujo": "piramide"
     },
     {
       "titulo": "Start with the base",
@@ -76,5 +77,5 @@
       ]
     }
   ],
-  "texto": "A demo is the easy part. Knowing if it got better or worse after a change is harder, so evals are on the list.\n\nThis is one possible order, not the only one.\n\nSave it. Which step are you on?\n\n#ai #aiengineering #llm #machinelearning #roadmap"
+  "texto": "An AI engineer roadmap in 9 steps. The demo is the easy part.\n\nKnowing if it got better or worse after a change is harder, so evals are on the list.\n\nThis is one possible order, not the only one.\n\nSave it for your next project.\n\n#aiengineer #aiengineering #llm #generativeai #airoadmap"
 }

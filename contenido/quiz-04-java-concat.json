@@ -7,7 +7,7 @@
   "lenguaje": "java",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "Two numbers plus a text. What does Java print?",
       "codigo": "System.out.println(1 + 2 + \"3\");",
       "opciones": [
         "123",

@@ -1,0 +1,39 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-29T22:00:00.000Z",
+  "formato": "post",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "One JOIN and your revenue went up",
+      "dibujo": "ventaInflada"
+    },
+    {
+      "titulo": "Two orders: 100 and 50",
+      "previo": "CREATE TABLE orders (id INT, total INT);\nINSERT INTO orders VALUES (1, 100), (2, 50);",
+      "codigo": "SELECT SUM(total) FROM orders;",
+      "salida": "150",
+      "texto": "So far, so good."
+    },
+    {
+      "titulo": "Now join the items",
+      "previo": "CREATE TABLE orders (id INT, total INT);\nINSERT INTO orders VALUES (1, 100), (2, 50);\nCREATE TABLE items (order_id INT, name TEXT);\nINSERT INTO items VALUES (1, 'book'), (1, 'lamp'), (2, 'pen');",
+      "codigo": "SELECT SUM(o.total)\nFROM orders o\nJOIN items i ON i.order_id = o.id;",
+      "salida": "250",
+      "texto": "Order 1 has two items, so it shows up twice and its 100 is added twice."
+    },
+    {
+      "titulo": "Only need to filter? EXISTS",
+      "previo": "CREATE TABLE orders (id INT, total INT);\nINSERT INTO orders VALUES (1, 100), (2, 50);\nCREATE TABLE items (order_id INT, name TEXT);\nINSERT INTO items VALUES (1, 'book'), (1, 'lamp'), (2, 'pen');",
+      "codigo": "SELECT SUM(o.total)\nFROM orders o\nWHERE EXISTS (\n  SELECT 1 FROM items i\n  WHERE i.order_id = o.id\n);",
+      "salida": "150"
+    },
+    {
+      "titulo": "Count the rows before and after",
+      "texto": "If a JOIN gives you more rows than the table you started with, any `SUM` on that table is suspicious.\n\n`SUM(DISTINCT total)` is not a fix: it would also drop two real orders with the same total."
+    }
+  ],
+  "texto": "A SQL JOIN can raise your revenue without a single new sale. Only in the report.\n\nJoining orders with their items repeats each order once per item. The SUM then adds the same total several times, with no error.\n\nCount the rows before and after the JOIN.\n\nHas a report ever given you too much money?\n\n#sql #sqltips #dataanalytics #dataengineering #sqljoins"
+}

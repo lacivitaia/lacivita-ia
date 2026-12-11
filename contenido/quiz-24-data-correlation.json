@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "y depends only on x. What is the correlation?",
       "codigo": "from statistics import correlation\n\nx = [-2, -1, 0, 1, 2]\ny = [4, 1, 0, 1, 4]\nprint(correlation(x, y))",
       "opciones": [
         "1.0",

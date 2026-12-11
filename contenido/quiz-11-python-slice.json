@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "A list of 3, sliced from 5. What does it print?",
       "codigo": "nums = [1, 2, 3]\nprint(nums[5:])",
       "opciones": [
         "IndexError",

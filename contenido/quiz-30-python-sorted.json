@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "How does Python sort these letters?",
       "codigo": "print(sorted([\"b\", \"A\", \"c\", \"B\"]))",
       "opciones": [
         "['A', 'b', 'B', 'c']",

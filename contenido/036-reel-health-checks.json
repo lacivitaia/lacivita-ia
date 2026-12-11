@@ -1,0 +1,35 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-17T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "cloud",
+  "lenguaje": "python",
+  "animacion": "balanceador",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "3 servers. Watch what happens when one dies",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "Server 2 is down.\nTraffic keeps coming",
+      "segundos": 4
+    },
+    {
+      "titulo": "Two failed health checks, then it is out",
+      "segundos": 6.2
+    },
+    {
+      "titulo": "Now users only reach healthy servers",
+      "segundos": 3.5
+    },
+    {
+      "titulo": "How long was that?",
+      "codigo": "interval = 30  # AWS ALB default\nfails = 2      # AWS ALB default\n\nprint(interval * fails, \"seconds\")",
+      "salida": "60 seconds",
+      "texto": "About a minute of errors. Both values can be changed.",
+      "segundos": 7
+    }
+  ],
+  "texto": "Load balancer health checks take time. Until they fail, users can still hit the dead server.\n\nWith the AWS Application Load Balancer defaults (a check every 30 seconds, 2 failures in a row), that takes about a minute.\n\nThe demo is sped up. Lower the interval if a minute is too long for you.\n\nDo you know what yours is set to?\n\n#loadbalancer #aws #systemdesign #devops #sre"
+}

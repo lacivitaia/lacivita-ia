@@ -7,7 +7,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "What does it print?",
+      "titulo": "Is the text \"False\" true or false in Python?",
       "codigo": "print(bool(\"False\"))",
       "opciones": [
         "True",

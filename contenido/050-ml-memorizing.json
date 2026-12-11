@@ -1,0 +1,37 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-30T22:00:00.000Z",
+  "formato": "post",
+  "tema": "ml",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "A perfect score that means nothing",
+      "dibujo": "fachada"
+    },
+    {
+      "titulo": "The answers are coin flips",
+      "texto": "100 random numbers, each with a random yes or no. There is nothing to learn here.",
+      "previo": "from random import seed, random, choice\nseed(1)",
+      "codigo": "x = [random() for _ in range(100)]\ny = [choice([0, 1]) for _ in x]\n\nmemory = dict(zip(x, y))\nok = sum(memory[a] == b for a, b in zip(x, y))\nprint(ok / 100)",
+      "salida": "1.0"
+    },
+    {
+      "titulo": "Now with new numbers",
+      "texto": "It answers with the closest number it remembers.",
+      "previo": "from random import seed, random, choice\nseed(1)\nx = [random() for _ in range(100)]\ny = [choice([0, 1]) for _ in x]\nmemory = dict(zip(x, y))",
+      "codigo": "ok = 0\nfor _ in range(10_000):\n    new, real = random(), choice([0, 1])\n    near = min(memory, key=lambda m: abs(m-new))\n    ok += memory[near] == real\nprint(round(ok / 10_000, 2))",
+      "salida": "0.51"
+    },
+    {
+      "titulo": "It memorized. It didn't learn",
+      "texto": "A score on the training data can't tell those two apart.\n\nOnly data the model has never seen can."
+    },
+    {
+      "titulo": "Keep some data locked away",
+      "texto": "Split before you do anything else. Use one part to train, one to choose between models, and a last one to test at the very end.\n\nIf you look at the test set to make decisions, it stops being a test."
+    }
+  ],
+  "texto": "Overfitting in one example: this model gets 100% and knows nothing.\n\nThe \"model\" is a dictionary. It is perfect on the data it has seen and does no better than a coin on new data.\n\nSo when someone shows you a score, ask which data it comes from.\n\nSend it to someone who is celebrating a 100%.\n\n#overfitting #machinelearning #datascience #mlengineering #modelevaluation"
+}

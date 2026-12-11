@@ -7,7 +7,8 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "A single NULL can empty your query"
+      "titulo": "A single NULL can empty your query",
+      "dibujo": "bandejaVacia"
     },
     {
       "titulo": "Customers with no orders",
@@ -27,5 +28,5 @@
       "salida": "Ben\nCleo"
     }
   ],
-  "texto": "NOT IN with a subquery that returns a NULL gives you zero rows, with no error at all. NOT EXISTS does not have that problem.\n\nIf your report came back empty, check this first.\n\n#sql #data #datascience #dataanalytics #database"
+  "texto": "SQL NOT IN can return zero rows because of a single NULL. No error, just an empty report.\n\nIt happens when the subquery returns a NULL. NOT EXISTS does not have that problem.\n\nSave this for the next time your report comes back empty.\n\n#sql #sqltips #dataanalytics #database #dataengineering"
 }

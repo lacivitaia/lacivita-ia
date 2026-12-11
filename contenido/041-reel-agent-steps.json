@@ -1,0 +1,31 @@
+{
+  "estado": "aprobado",
+  "publicar": "2026-12-20T18:00:00.000Z",
+  "formato": "reel",
+  "tema": "ia",
+  "lenguaje": "python",
+  "animacion": "filtros",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "95% right per step.\nMost tasks still fail",
+      "segundos": 2.8
+    },
+    {
+      "titulo": "100 tasks, 20 steps each",
+      "segundos": 4.5
+    },
+    {
+      "titulo": "Every step loses a few more",
+      "segundos": 6.5
+    },
+    {
+      "titulo": "Small errors multiply",
+      "codigo": "print(round(0.95 ** 20, 2))",
+      "salida": "0.36",
+      "texto": "Only 36 of 100 get to the end without a mistake. Fewer steps and a check after each one help.",
+      "segundos": 7.5
+    }
+  ],
+  "texto": "AI agents can be right 95% of the time on each step and still fail most tasks.\n\nSay a task takes 20 steps. If one mistake ruins it and the steps fail independently, only about 36% come out right.\n\nReal agents can notice a mistake and fix it, so let them check their work: run the tests, validate the output, ask a person before something risky.\n\nThe 95% is an example, not a measurement.\n\nHow many steps does your agent take?\n\n#aiagents #llm #aiengineering #agenticai #generativeai"
+}
