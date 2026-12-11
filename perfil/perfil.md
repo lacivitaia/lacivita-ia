@@ -4,7 +4,7 @@
 
 **Nombre** (Instagram lo usa en las búsquedas):
 
-    Lacivita | Python, IA y Data
+    Lacivita - Code, IA, Data
 
 **Biografía** (máximo 150 caracteres):
 
