@@ -6,6 +6,7 @@
     "verificar": "node src/verificar.mjs",
     "generar": "node src/generar.mjs",
     "perfil": "node src/perfil.mjs",
+    "ver": "node src/vista.mjs",
     "aprobar": "node src/aprobar.mjs",
     "publicar": "node src/publicar.mjs",
     "token": "node src/token.mjs"

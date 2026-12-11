@@ -8,6 +8,7 @@ Genera y publica carruseles, historias y reels en Instagram con la API oficial.
 |---|---|
 | `npm run verificar` | Ejecuta el código de cada lámina y lo compara con la salida que muestra |
 | `npm run generar` | Crea imágenes y videos en `salida/` (`-- 005` para una sola pieza) |
+| `npm run ver` | Abre una vista previa del perfil en http://localhost:4173 |
 | `npm run aprobar -- 001 007` | Aprueba piezas y les asigna fecha (`-- todo` para todas, sin nada para listar) |
 | `npm run publicar -- --prueba` | Muestra qué saldría ahora, sin publicar |
 | `npm run token` | Comprueba el token de `.env` y cuándo vence. Con `-- --github` también lo guarda como secreto del repositorio |
