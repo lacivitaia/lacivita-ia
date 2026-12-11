@@ -7,7 +7,7 @@ const rico = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\n/g,
 const CLAVES = {
   python: 'def return if elif else for while in is not and or import from as class with try except lambda None True False print yield pass',
   java: 'public private static final class void int long boolean new return if else for while import String Integer var true false null',
-  cpp: 'int long unsigned signed char bool const auto void return if else for while include using namespace struct class template sizeof true false nullptr size_t',
+  cpp: 'int double float long unsigned signed char bool const auto void return if else for while include using namespace struct class template sizeof true false nullptr size_t',
   sql: 'SELECT FROM WHERE NOT IN IS NULL AND OR JOIN LEFT ON GROUP BY ORDER INSERT INTO VALUES CREATE TABLE EXISTS AS COUNT',
 };
 

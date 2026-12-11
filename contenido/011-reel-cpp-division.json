@@ -1,0 +1,38 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "reel",
+  "tema": "cpp",
+  "lenguaje": "cpp",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "En C++, 5 / 2 da 2",
+      "segundos": 2.5
+    },
+    {
+      "titulo": "Aunque lo guardes en un double",
+      "codigo": "double x = 5 / 2;\ncout << x;",
+      "salida": "2",
+      "segundos": 5
+    },
+    {
+      "titulo": "Primero divide, después convierte",
+      "texto": "Los dos números son `int`, así que la división es entera. Los decimales ya se perdieron.",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Con un double alcanza",
+      "codigo": "double x = 5.0 / 2;\ncout << x;",
+      "salida": "2.5",
+      "segundos": 5
+    },
+    {
+      "titulo": "Si son variables, convertí una",
+      "codigo": "int a = 5, b = 2;\ncout << static_cast<double>(a) / b;",
+      "salida": "2.5",
+      "segundos": 6
+    }
+  ],
+  "texto": "En C y C++, dividir dos enteros da un entero. Guardar el resultado en un double no recupera los decimales, porque la conversión ocurre después.\n\nConvertí uno de los dos antes de dividir.\n\n#cpp #cplusplus #programacion #coding #aprenderaprogramar"
+}

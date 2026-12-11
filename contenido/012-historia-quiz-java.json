@@ -1,0 +1,23 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "historia",
+  "tema": "java",
+  "lenguaje": "java",
+  "laminas": [
+    {
+      "titulo": "¿Qué imprime?",
+      "codigo": "String a = \"hola\";\nString b = new String(\"hola\");\nSystem.out.println(a == b);",
+      "opciones": [
+        "true",
+        "false"
+      ]
+    },
+    {
+      "titulo": "B. Imprime false",
+      "codigo": "String a = \"hola\";\nString b = new String(\"hola\");\nSystem.out.println(a == b);",
+      "salida": "false",
+      "texto": "`==` pregunta si son el mismo objeto. Para comparar el texto, `a.equals(b)`."
+    }
+  ]
+}

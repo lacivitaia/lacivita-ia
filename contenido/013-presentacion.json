@@ -1,0 +1,34 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "ia",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Errores de código que parecen imposibles"
+    },
+    {
+      "titulo": "Como este",
+      "codigo": "a = [[0] * 2] * 2\na[0][0] = 1\nprint(a)",
+      "salida": "[[1, 0], [1, 0]]",
+      "texto": "Cambiaste una fila y cambiaron las dos."
+    },
+    {
+      "titulo": "Y por qué pasan",
+      "codigo": "a = [[0] * 2 for _ in range(2)]\na[0][0] = 1\nprint(a)",
+      "salida": "[[1, 0], [0, 0]]",
+      "texto": "`[fila] * 2` repite la misma lista. Con `for` se crea una nueva por fila."
+    },
+    {
+      "titulo": "Un color por tema",
+      "texto": "Amarillo: Python\nNaranja: Java\nAzul: C y C++\nCeleste: SQL y datos\nVerde: machine learning\nRosa: LLMs"
+    },
+    {
+      "titulo": "Todo se puede correr",
+      "texto": "Los ejemplos con resultado se ejecutan antes de publicarse.\n\nEl contenido se hace con IA. Si encontrás un error, avisame en los comentarios."
+    }
+  ],
+  "texto": "Acá vas a encontrar errores de código que parecen imposibles, explicados con ejemplos cortos que podés correr.\n\nPython, Java, C/C++, SQL, machine learning y LLMs, en español.\n\n¿Qué tema querés ver primero?\n\n#programacion #python #inteligenciaartificial #datascience #coding"
+}

@@ -1,0 +1,35 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "ml",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "99% de accuracy y no detecta nada"
+    },
+    {
+      "titulo": "Un modelo que siempre dice \"no\"",
+      "codigo": "fraude = [1] * 10 + [0] * 990\nmodelo = [0] * 1000\n\nok = sum(f == m for f, m in\n         zip(fraude, modelo))\nprint(ok / 1000)",
+      "salida": "0.99",
+      "texto": "Ejemplo: 1000 operaciones, 10 son fraude."
+    },
+    {
+      "titulo": "¿Cuántos fraudes encontró?",
+      "previo": "fraude = [1] * 10 + [0] * 990\nmodelo = [0] * 1000",
+      "codigo": "hallados = sum(f and m for f, m in\n               zip(fraude, modelo))\nprint(hallados / sum(fraude))",
+      "salida": "0.0",
+      "texto": "Esto es el recall: de los fraudes reales, qué parte detectó."
+    },
+    {
+      "titulo": "Precision y recall",
+      "texto": "Precision: de lo que marcó como fraude, cuánto lo era.\n\nRecall: de los fraudes que había, cuántos encontró."
+    },
+    {
+      "titulo": "Compará contra lo más tonto",
+      "texto": "Antes de festejar un número, mirá cuánto saca un modelo que siempre responde la clase más común.\n\nSi empata con el tuyo, el tuyo no aprendió nada útil."
+    }
+  ],
+  "texto": "Con clases desbalanceadas, la accuracy engaña: alcanza con responder siempre lo más común.\n\nMirá precision y recall, y compará siempre contra un modelo base.\n\nLos números son un ejemplo armado para mostrar el problema.\n\n#machinelearning #datascience #python #ia #data"
+}
