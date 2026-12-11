@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main } # lo último, no lo que había cuando se encoló: evita publicar dos veces
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: node src/publicar.mjs
