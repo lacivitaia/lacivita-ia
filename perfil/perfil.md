@@ -11,7 +11,6 @@
     💻 Java - Python - C/C++
     🤖 LLMs - Machine Learning - IA
     📊 Data
-    🚀 Menos humo, más código
 
 **Categoría:** Educación · **Tipo de cuenta:** Creador o Empresa
 
