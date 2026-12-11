@@ -1,5 +1,7 @@
 // Publica lo que esté "aprobado" y cuya fecha "publicar" ya pasó.
-//   npm run publicar -- --prueba   muestra qué haría, sin llamar a Instagram
+//   npm run publicar -- --prueba     muestra qué haría, sin llamar a Instagram
+//   npm run publicar -- --archivos   lista los archivos que hacen falta ahora
+//   PROBAR=048                       solo comprueba que los archivos de esa pieza se puedan descargar; no publica
 // Variables: IG_TOKEN, MEDIA_URL (base pública donde están los archivos de salida/)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { leerPiezas, archivos } from './piezas.mjs';
@@ -15,12 +17,19 @@ const dormir = ms => new Promise(r => setTimeout(r, ms));
 const todas = leerPiezas();
 for (const p of todas) if (p.estado === 'publicando') console.error(`REVISAR ${p.id}: quedó a medias. Mirá en Instagram si salió y poné "publicado" o "aprobado".`);
 for (const p of todas) if (p.serie !== 'quiz' && p.estado === 'aprobado' && Number.isNaN(Date.parse(p.publicar))) console.error(`REVISAR ${p.id}: aprobada pero sin fecha válida en "publicar".`);
-const listas = todas.filter(p => p.serie !== 'quiz' && p.estado === 'aprobado' && Date.parse(p.publicar) <= Date.now())
+const probar = process.env.PROBAR;
+const listas = probar ? todas.filter(p => p.id.startsWith(probar)) : todas.filter(p => p.serie !== 'quiz' && p.estado === 'aprobado' && Date.parse(p.publicar) <= Date.now())
   .sort((a, b) => Date.parse(a.publicar) - Date.parse(b.publicar)).slice(0, MAX_POR_VEZ);
 const quiz = quizDeHoy(todas);
-if (quiz) listas.unshift(quiz);
+if (quiz && !probar) listas.unshift(quiz);
+if (process.argv.includes('--archivos')) { for (const p of listas) for (const a of archivos(p)) console.log(a); process.exit(0); }
 if (!listas.length) { console.log('Nada para publicar.'); process.exit(0); }
 if (prueba) { for (const p of listas) console.log('Publicaría', p.id, archivos(p)); process.exit(0); }
+if (probar) {
+  let mal = 0;
+  for (const a of listas.flatMap(archivos)) { const r = await fetch(`${BASE}/${a}`); console.log(r.status, r.headers.get('content-type'), (await r.arrayBuffer()).byteLength, a); if (!r.ok) mal = 1; }
+  process.exit(mal);
+}
 if (!TOKEN || !BASE) { console.error('Faltan IG_TOKEN o MEDIA_URL'); process.exit(1); }
 
 async function api(metodo, ruta, datos = {}) {

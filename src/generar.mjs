@@ -27,7 +27,7 @@ function pistaTeclas(tiempos, dur) {
   return pcm;
 }
 
-// crf 24: jsDelivr no sirve repositorios de más de 150 MB, y los videos quedan en el repositorio.
+// crf 24: los videos quedan en el repositorio y jsDelivr no sirve archivos de más de 20 MB.
 // Video a partir de los cuadros que llegan por stdin y la pista de sonido
 function codificar(dir, dur) {
   return spawn(ffmpeg.path, ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-i', `${dir}/teclas.wav`,

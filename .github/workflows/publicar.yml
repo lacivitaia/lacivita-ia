@@ -7,6 +7,9 @@ on:
       max:
         description: Cuántas piezas publicar como máximo
         default: '2'
+      probar:
+        description: Número de pieza para comprobar sus archivos sin publicar
+        default: ''
 permissions:
   contents: write
 concurrency: publicar
@@ -19,11 +22,23 @@ jobs:
         with: { ref: main } # lo último, no lo que había cuando se encoló: evita publicar dos veces
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
+      # jsDelivr rechaza versiones de más de 50 MB: se arma una solo con lo que sale ahora, en la rama "media"
+      - name: Preparar los archivos
+        env:
+          PROBAR: ${{ inputs.probar }}
+        run: |
+          node src/publicar.mjs --archivos > "$RUNNER_TEMP/lista"
+          [ -s "$RUNNER_TEMP/lista" ] || exit 0
+          export GIT_INDEX_FILE="$RUNNER_TEMP/indice"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" add --pathspec-from-file="$RUNNER_TEMP/lista"
+          sha=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$(git write-tree)" -m "Archivos para publicar")
+          git push -f origin "$sha:refs/heads/media"
+          echo "MEDIA_URL=https://cdn.jsdelivr.net/gh/$GITHUB_REPOSITORY@$sha" >> "$GITHUB_ENV"
       - run: node src/publicar.mjs
         env:
+          PROBAR: ${{ inputs.probar }}
           IG_MAX: ${{ inputs.max || '2' }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          MEDIA_URL: https://cdn.jsdelivr.net/gh/${{ github.repository }}@${{ github.sha }}
       - name: Guardar qué se publicó
         if: always()
         run: |
