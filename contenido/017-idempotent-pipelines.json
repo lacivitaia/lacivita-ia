@@ -1,0 +1,36 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "data",
+  "lenguaje": "sql",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "Your pipeline ran twice. Did sales double?"
+    },
+    {
+      "titulo": "A job fails and retries",
+      "previo": "CREATE TABLE sales(id INT, total INT);",
+      "codigo": "INSERT INTO sales VALUES (1, 50);\n-- timeout, the job runs again\nINSERT INTO sales VALUES (1, 50);\n\nSELECT SUM(total) FROM sales;",
+      "salida": "100",
+      "texto": "One sale of 50. The report says 100."
+    },
+    {
+      "titulo": "Make it idempotent",
+      "texto": "Idempotent means running it twice leaves the same result as running it once.\n\nRetries will happen. Your pipeline should survive them."
+    },
+    {
+      "titulo": "Upsert by key",
+      "previo": "CREATE TABLE sales(id INT PRIMARY KEY, total INT); INSERT INTO sales VALUES (1, 50);",
+      "codigo": "-- second run, id is the primary key\nINSERT INTO sales VALUES (1, 50)\nON CONFLICT (id) DO UPDATE\nSET total = excluded.total;\n\nSELECT SUM(total) FROM sales;",
+      "salida": "50",
+      "texto": "Works in PostgreSQL and SQLite. Other databases have `MERGE` or similar."
+    },
+    {
+      "titulo": "Test it the easy way",
+      "texto": "Run the job twice on a copy of your data.\n\nIf the totals change the second time, you found the bug before your boss did."
+    }
+  ],
+  "texto": "Networks fail, jobs time out, schedulers retry. If your pipeline only inserts, every retry can duplicate data.\n\nUse a unique key and an upsert, or replace the whole partition on each run.\n\nHave you ever shipped a duplicated report?\n\n#dataengineering #sql #data #etl #postgresql"
+}

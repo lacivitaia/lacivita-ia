@@ -1,0 +1,37 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "reel",
+  "tema": "data",
+  "lenguaje": "python",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "titulo": "Your pipeline just ate a zero",
+      "segundos": 2.5
+    },
+    {
+      "titulo": "A zip code from Cambridge, MA",
+      "codigo": "zip_code = \"02139\"\nprint(int(zip_code))",
+      "salida": "2139",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "It looks like a number. It isn't",
+      "texto": "You'll never add two zip codes. Same for phone numbers, account numbers and IDs.",
+      "segundos": 5.5
+    },
+    {
+      "titulo": "Keep it as text",
+      "codigo": "import csv\n\nfile = [\"zip\", \"02139\"]\nrow = next(csv.DictReader(file))\nprint(row[\"zip\"])",
+      "salida": "02139",
+      "segundos": 6.5
+    },
+    {
+      "titulo": "Set the types yourself",
+      "texto": "Many tools guess column types when they load a file. Don't let them guess your IDs.",
+      "segundos": 5
+    }
+  ],
+  "texto": "If you can't do math with it, it probably isn't a number.\n\nIn pandas, read_csv turns 02139 into 2139 unless you tell it otherwise: pd.read_csv(file, dtype={\"zip\": str}).\n\nSave it for your next CSV.\n\n#dataengineering #python #data #pandas #datascience"
+}
