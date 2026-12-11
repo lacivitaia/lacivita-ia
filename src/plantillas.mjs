@@ -82,15 +82,49 @@ ${leer('animado/portadas.js')}
 const ctx = document.querySelector('canvas').getContext('2d'), m = crearMotor(ctx, '${TEMAS[pieza.tema].color}'), h1 = document.querySelector('h1');
 ctx.translate(0, -SUBE); m.empezar(); DIBUJOS['${s.dibujo}'](m); m.terminar();
 for (let px = 190; px > 90; px -= 4) { h1.style.fontSize = px + 'px'; if (h1.offsetHeight <= 430 && h1.scrollWidth <= h1.clientWidth) break; }
+window.listo = 1;
 </script>`;
 }
 
 export function pagina(pieza, i) {
   const l = pieza.laminas, tam = FORMATOS[pieza.formato], s = l[i];
+  if (pieza.serie === 'quiz') return paginaQuiz(pieza, i);
   if (s.dibujo) return portadaDibujada(pieza, s, tam);
   return `<!doctype html><meta charset="utf-8"><style>${css(pieza.tema, tam, pieza.formato)}</style><div class="marco">${
-    pieza.serie === 'quiz' ? pie('Daily quiz', TEMAS[pieza.tema].nombre) : tira(pieza.tema, l.length > 1 ? `${i + 1}/${l.length}` : '')}<div class="centro">${cuerpo(s, pieza.lenguaje)}</div>${
+    tira(pieza.tema, l.length > 1 ? `${i + 1}/${l.length}` : '')}<div class="centro">${cuerpo(s, pieza.lenguaje)}</div>${
     pie(USUARIO, l.length > 1 && i < l.length - 1 ? (pieza.formato === 'historia' ? 'Tap for the answer' : 'Swipe') : '')}</div>`;
+}
+
+// Quiz en 3D: las opciones son bloques. En la respuesta, el correcto se adelanta con la bola encima y los otros quedan vacíos.
+export function paginaQuiz(pieza, i) {
+  const [q, r] = pieza.laminas, s = i ? r : q, buena = 'ABCD'.indexOf(r.titulo[0]), tam = FORMATOS.historia;
+  const opciones = `<ol class="bloques">${q.opciones.map((o, k) => `<li class="${!i ? '' : k === buena ? 'buena' : 'mala'}"><span>${rico(o)}</span></li>`).join('')}</ol>`;
+  const titulo = i ? r.titulo.replace(/^[A-D]\. /, '') : q.titulo, px = titulo.length < 26 ? 124 : titulo.length < 34 ? 108 : 94;
+  // La respuesta no repite el código de la pregunta: la salida ya está en el bloque correcto.
+  const bloque = s.codigo && !(i && s.codigo === q.codigo) ? bloqueCodigo(s, pieza.lenguaje) : '', texto = s.texto ? `<p>${rico(s.texto)}</p>` : '';
+  return `<!doctype html><meta charset="utf-8"><style>${css(pieza.tema, tam, 'historia')}
+canvas{position:absolute;inset:0}.centro{gap:40px}.codigo{padding:36px 40px}p{font-size:${i ? 52 : 44}px}.bloques{gap:40px;margin:${i ? 110 : 40}px 34px 0 0}
+.bloques li{border:0;border-radius:0;padding:24px 34px;color:${BLANCO};font-weight:600}.buena{transform:translateX(34px)}.bloques .buena{color:${TINTA}}.bloques .mala{color:${TINTA}}
+</style><canvas width="1080" height="1920"></canvas><div class="marco">${pie('Daily quiz', TEMAS[pieza.tema].nombre)}<div class="centro"><h1 style="font-size:${px}px">${rico(titulo)}</h1>${bloque + texto + opciones}</div>${pie(USUARIO, i ? 'Got it right? Reply' : 'Tap for the answer')}</div><script>
+${leer('animado/motor.js')}
+document.fonts.ready.then(() => {
+  const ctx = document.querySelector('canvas').getContext('2d'), m = crearMotor(ctx, '${TEMAS[pieza.tema].color}');
+  Object.assign(m.cam, { giro: .5, alto: .42, dist: 22, cy: 1250 }); m.empezar(); m.terminar();
+  const cara = (pts, c, raya) => { ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(...p) : ctx.moveTo(...p)); ctx.closePath(); if (c) { ctx.fillStyle = c; ctx.fill(); } ctx.setLineDash(raya || []); ctx.strokeStyle = '${TINTA}'; ctx.lineWidth = raya ? 4 : 3; ctx.lineJoin = 'round'; ctx.stroke(); ctx.setLineDash([]); };
+  const bola = (x, y, R) => { const g = ctx.createRadialGradient(x - R * .35, y - R * .4, R * .1, x, y, R * 1.05); g.addColorStop(0, '#F6C6C4'); g.addColorStop(.45, ROJO); g.addColorStop(1, '#98261F'); ctx.beginPath(); ctx.arc(x, y, R, 0, 7); ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = TINTA; ctx.lineWidth = 3; ctx.stroke(); };
+  const lis = [...document.querySelectorAll('.bloques li')], E = 34; // E: profundidad del bloque
+  lis.toReversed().forEach(li => {
+    const b = li.getBoundingClientRect(), x = b.left, y = b.top, X = b.right, Y = b.bottom, mala = li.className === 'mala', buena = li.className === 'buena';
+    if (!mala) { ctx.save(); ctx.filter = 'blur(12px)'; ctx.globalAlpha = .25; ctx.fillStyle = TINTA; ctx.fillRect(x + 26, y + 16, X - x + 20, Y - y + 8); ctx.restore(); }
+    const frente = [[x, y], [X, y], [X, Y], [x, Y]], arriba = [[x, y], [x + E, y - E], [X + E, y - E], [X, y]], lado = [[X, y], [X + E, y - E], [X + E, Y - E], [X, Y]];
+    if (mala) { cara(arriba, null, [12, 12]); cara(lado, null, [12, 12]); cara(frente, null, [12, 12]); }
+    else { cara(arriba, buena ? '#FFFFFF' : '#3A3A3A'); cara(lado, buena ? '#BDBDBD' : '#060606'); cara(frente, buena ? '#FFFFFF' : '#1B1B1B'); }
+  });
+  const en = document.querySelector('.buena')?.getBoundingClientRect();
+  if (en) bola(en.right - 90, en.top - E / 2 - 44, 46); // en la pregunta no hay bola: parecería marcar una opción
+  window.listo = 1;
+});
+</script>`;
 }
 
 export function paginaReel(pieza) {

@@ -94,6 +94,7 @@ for (const p of leerPiezas(process.argv[2])) try {
   if (p.formato === 'reel') { await (p.animacion ? reelAnimado : reel)(nav, p, dir); rmSync(`${dir}/teclas.wav`); }
   else for (let i = 0; i < p.laminas.length; i++) {
     const pag = await cargar(nav, pagina(p, i), FORMATOS[p.formato]);
+    if (await pag.$('canvas')) await pag.waitForFunction('window.listo', { timeout: 10000 });
     await pag.screenshot({ path: `${dir}/${i + 1}.jpg`, type: 'jpeg', quality: 93 });
     await pag.close();
   }
