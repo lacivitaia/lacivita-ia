@@ -1,10 +1,10 @@
 // Ejecuta cada lámina con "codigo" + "salida" y compara con lo que muestra la imagen.
 // Python: pyodide · Java: JDK local · SQL: SQLite de Node · C/C++: godbolt.org (solo viaja el fragmento)
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { leerPiezas } from './piezas.mjs';
+import { leerPiezas, archivos } from './piezas.mjs';
 
 let py;
 const correr = {
@@ -41,6 +41,8 @@ let mal = 0;
 for (const p of leerPiezas(process.argv[2])) {
   if (p.texto?.length > 2200) { mal++; console.error('MAL ', p.id, 'texto de más de 2200 caracteres'); }
   if ((p.texto?.match(/#[\p{L}\d_]+/gu) || []).length > 30) { mal++; console.error('MAL ', p.id, 'más de 30 hashtags'); }
+  // jsDelivr no entrega más de 50 MB por corrida: ver ERRORES.md
+  for (const a of archivos(p)) if (statSync(a, { throwIfNoEntry: false })?.size > 15e6) { mal++; console.error('MAL ', p.id, a, 'pesa más de 15 MB'); }
   if (p.serie === 'quiz') {
     // La letra del título tiene que ser la opción que coincide con la salida real
     const [q, r] = p.laminas, letra = r?.titulo.match(/^([A-D])\. /)?.[1], op = q.opciones?.['ABCD'.indexOf(letra)];

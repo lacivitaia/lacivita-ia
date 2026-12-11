@@ -2,7 +2,7 @@
 
 Genera y publica carruseles, historias y reels en Instagram con la API oficial.
 
-    contenido/*.json  →  npm run verificar  →  npm run generar  →  npm run aprobar  →  GitHub publica cada hora
+    contenido/*.json  →  npm run verificar  →  npm run generar  →  npm run aprobar  →  GitHub publica
 
 | Comando | Qué hace |
 |---|---|
@@ -19,6 +19,8 @@ Las piezas `contenido/quiz-*.json` no llevan fecha. Una vez aprobadas (`npm run 
 
 ## Aprobación
 
+Cada día sale un reel a las 10, un quiz a las 12 y un post a las 19.
+
 Solo se publica lo que está en estado `aprobado`. Después de aprobar hay que subir los cambios a GitHub.
 
 ## Puesta en marcha (una sola vez)
@@ -28,5 +30,7 @@ Solo se publica lo que está en estado `aprobado`. Después de aprobar hay que s
 3. **Token.** Copiá `.env.example` como `.env` y pegá el token en `IG_TOKEN`. No lo compartas ni lo pegues en un chat.
 4. **GitHub.** `gh auth login`, crear un repositorio **público** (Instagram descarga las imágenes desde ahí) y subir esta carpeta. `.env` queda afuera.
 5. **Secreto.** `npm run token -- --github`.
+
+Los problemas que ya pasaron y cómo evitarlos están en `ERRORES.md`.
 
 Si una pieza queda en `publicando`, algo se cortó a mitad de camino: fijate en Instagram si salió y cambiá el estado a mano.

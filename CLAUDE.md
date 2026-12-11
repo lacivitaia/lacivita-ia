@@ -2,6 +2,7 @@
 
 Leé `README.md` y dos o tres archivos de `contenido/` antes de crear piezas nuevas.
 
+- Antes de tocar la publicación, el workflow o el peso de los archivos, leé `ERRORES.md`. Anotá ahí los errores nuevos.
 - Una pieza = un JSON `contenido/NNN-tema-idea.json`, con número correlativo, `"estado": "borrador"` y `"publicar": null`.
 - Nunca apruebes ni publiques: eso lo decide la persona.
 - `formato`: `post` (carrusel, hasta 20 láminas; mejor 4 a 6), `historia` o `reel` (usa `escenas` con `segundos`; 15 a 30 s en total).
