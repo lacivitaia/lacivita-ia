@@ -25,7 +25,7 @@ const correr = {
     const db = new DatabaseSync(':memory:'), partes = c.split(';').map(x => x.trim()).filter(Boolean), ultima = partes.pop();
     partes.forEach(x => db.exec(x));
     const r = db.prepare(ultima).all();
-    return r.length ? r.map(f => Object.values(f).map(v => v ?? 'NULL').join(' | ')).join('\n') : '(0 filas)';
+    return r.length ? r.map(f => Object.values(f).map(v => v ?? 'NULL').join(' | ')).join('\n') : '(0 rows)';
   },
   async cpp(c) {
     const r = await fetch('https://godbolt.org/api/compiler/g132/compile', {

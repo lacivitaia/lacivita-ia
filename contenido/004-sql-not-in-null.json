@@ -7,25 +7,25 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Un solo NULL te vacía la consulta"
+      "titulo": "A single NULL can empty your query"
     },
     {
-      "titulo": "Clientes sin pedidos",
-      "previo": "CREATE TABLE clientes(id INT, nombre TEXT); INSERT INTO clientes VALUES (1,'Ana'),(2,'Beto'),(3,'Caro'); CREATE TABLE pedidos(cliente_id INT); INSERT INTO pedidos VALUES (1),(NULL);",
-      "codigo": "SELECT nombre FROM clientes\nWHERE id NOT IN (\n  SELECT cliente_id FROM pedidos\n);",
-      "salida": "(0 filas)",
-      "texto": "Hay 3 clientes y solo Ana compró. Deberían salir Beto y Caro."
+      "titulo": "Customers with no orders",
+      "previo": "CREATE TABLE customers(id INT, name TEXT); INSERT INTO customers VALUES (1,'Ana'),(2,'Ben'),(3,'Cleo'); CREATE TABLE orders(customer_id INT); INSERT INTO orders VALUES (1),(NULL);",
+      "codigo": "SELECT name FROM customers\nWHERE id NOT IN (\n  SELECT customer_id FROM orders\n);",
+      "salida": "(0 rows)",
+      "texto": "There are 3 customers and only Ana ordered. Ben and Cleo should show up."
     },
     {
-      "titulo": "Hay un pedido con cliente NULL",
-      "texto": "Para SQL, comparar contra `NULL` no da verdadero ni falso: da desconocido.\n\nEntonces `2 NOT IN (1, NULL)` tampoco es verdadero, y la fila se descarta."
+      "titulo": "One order has a NULL customer",
+      "texto": "In SQL, comparing with `NULL` is neither true nor false: it is unknown.\n\nSo `2 NOT IN (1, NULL)` is not true either, and the row is dropped."
     },
     {
-      "titulo": "Usá NOT EXISTS",
-      "previo": "CREATE TABLE clientes(id INT, nombre TEXT); INSERT INTO clientes VALUES (1,'Ana'),(2,'Beto'),(3,'Caro'); CREATE TABLE pedidos(cliente_id INT); INSERT INTO pedidos VALUES (1),(NULL);",
-      "codigo": "SELECT nombre FROM clientes c\nWHERE NOT EXISTS (\n  SELECT 1 FROM pedidos p\n  WHERE p.cliente_id = c.id\n);",
-      "salida": "Beto\nCaro"
+      "titulo": "Use NOT EXISTS",
+      "previo": "CREATE TABLE customers(id INT, name TEXT); INSERT INTO customers VALUES (1,'Ana'),(2,'Ben'),(3,'Cleo'); CREATE TABLE orders(customer_id INT); INSERT INTO orders VALUES (1),(NULL);",
+      "codigo": "SELECT name FROM customers c\nWHERE NOT EXISTS (\n  SELECT 1 FROM orders o\n  WHERE o.customer_id = c.id\n);",
+      "salida": "Ben\nCleo"
     }
   ],
-  "texto": "NOT IN con una subconsulta que devuelve algún NULL da cero filas, sin ningún error. NOT EXISTS no tiene ese problema.\n\nSi tu reporte salió vacío, revisá esto primero.\n\n#sql #data #datascience #analisisdedatos #basesdedatos"
+  "texto": "NOT IN with a subquery that returns a NULL gives you zero rows, with no error at all. NOT EXISTS does not have that problem.\n\nIf your report came back empty, check this first.\n\n#sql #data #datascience #dataanalytics #database"
 }

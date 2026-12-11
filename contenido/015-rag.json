@@ -1,0 +1,34 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "llm",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "RAG is search plus a prompt"
+    },
+    {
+      "titulo": "The model hasn't read your docs",
+      "texto": "It wasn't trained on your company's refund policy.\n\nRAG finds the relevant text first, then hands it to the model along with the question."
+    },
+    {
+      "titulo": "Step 1: retrieve",
+      "codigo": "docs = [\"Refunds take 5 days\",\n        \"Shipping is free\"]\nq = {\"how\", \"long\", \"do\",\n     \"refunds\", \"take\"}\n\nbest = max(docs, key=lambda d:\n  len(q & set(d.lower().split())))\nprint(best)",
+      "salida": "Refunds take 5 days",
+      "texto": "A toy search by shared words. Real systems often use embeddings."
+    },
+    {
+      "titulo": "Step 2: build the prompt",
+      "previo": "best = \"Refunds take 5 days\"",
+      "codigo": "prompt = f\"\"\"Use only this text:\n{best}\n\nHow long do refunds take?\"\"\"\nprint(prompt)",
+      "salida": "Use only this text:\nRefunds take 5 days\n\nHow long do refunds take?"
+    },
+    {
+      "titulo": "Bad search, bad answer",
+      "texto": "If the right text isn't retrieved, the model can't use it.\n\nWhen RAG fails, check what it retrieved before you touch the prompt."
+    }
+  ],
+  "texto": "RAG stands for retrieval-augmented generation: search first, then answer using what you found.\n\nThe search in this example is a toy, but the two steps are the same in a real system.\n\nSave it for your next project.\n\n#rag #llm #ai #python #machinelearning"
+}

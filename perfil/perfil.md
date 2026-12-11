@@ -8,9 +8,9 @@
 
 **Biografía** (máximo 150 caracteres):
 
-    💻 Java - Python - C/C++
-    🤖 LLMs - Machine Learning - IA
-    📊 Data
+    💻 Java | Python | C/C++ | SQL
+    🤖 LLMs | Machine Learning | AI Agents | RAG | Prompts
+    📊 Data | Statistics | Visualization
 
 **Categoría:** Educación · **Tipo de cuenta:** Creador o Empresa
 

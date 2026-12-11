@@ -6,18 +6,18 @@
   "lenguaje": "java",
   "laminas": [
     {
-      "titulo": "¿Qué imprime?",
-      "codigo": "String a = \"hola\";\nString b = new String(\"hola\");\nSystem.out.println(a == b);",
+      "titulo": "What does it print?",
+      "codigo": "String a = \"hello\";\nString b = new String(\"hello\");\nSystem.out.println(a == b);",
       "opciones": [
         "true",
         "false"
       ]
     },
     {
-      "titulo": "B. Imprime false",
-      "codigo": "String a = \"hola\";\nString b = new String(\"hola\");\nSystem.out.println(a == b);",
+      "titulo": "B. It prints false",
+      "codigo": "String a = \"hello\";\nString b = new String(\"hello\");\nSystem.out.println(a == b);",
       "salida": "false",
-      "texto": "`==` pregunta si son el mismo objeto. Para comparar el texto, `a.equals(b)`."
+      "texto": "`==` asks if they are the same object. To compare the text, `a.equals(b)`."
     }
   ]
 }

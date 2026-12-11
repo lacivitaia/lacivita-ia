@@ -6,8 +6,8 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Código, datos e IA en español",
-      "texto": "Python, Java, C/C++, machine learning y LLMs. Ejemplos cortos, con el código ejecutado antes de publicarse."
+      "titulo": "Code, data and AI",
+      "texto": "Python, Java, C/C++, SQL, machine learning, LLMs and agents. Short examples you can run yourself."
     }
   ]
 }

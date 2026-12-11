@@ -6,7 +6,7 @@ export const TEMAS = {
   cpp:    { nombre: 'C / C++', color: '#6FA8FF' },
   ml:     { nombre: 'Machine learning', color: '#3DD68C' },
   llm:    { nombre: 'LLMs', color: '#FF9BD2' },
-  ia:     { nombre: 'IA', color: '#C6A8FF' },
+  ia:     { nombre: 'AI', color: '#C6A8FF' },
   data:   { nombre: 'Data', color: '#5FE0E6' },
 };
 export const USUARIO = '@lacivita.ia';

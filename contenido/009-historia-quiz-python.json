@@ -6,7 +6,7 @@
   "lenguaje": "python",
   "laminas": [
     {
-      "titulo": "¿Qué imprime?",
+      "titulo": "What does it print?",
       "codigo": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
       "opciones": [
         "[1, 2, 3]",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "titulo": "B",
+      "titulo": "B. It prints four items",
       "codigo": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
       "salida": "[1, 2, 3, 4]",
-      "texto": "`b = a` no copia la lista: le pone otro nombre. Para copiarla, `a.copy()`."
+      "texto": "`b = a` doesn't copy the list: it gives it a second name. To copy it, `a.copy()`."
     }
   ]
 }

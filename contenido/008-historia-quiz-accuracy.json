@@ -5,16 +5,16 @@
   "tema": "ml",
   "laminas": [
     {
-      "titulo": "99% de accuracy. ¿Es un buen modelo?",
-      "texto": "Detecta fraude. El 1% de las operaciones es fraude.",
+      "titulo": "99% accuracy. Is it a good model?",
+      "texto": "It detects fraud. 1% of transactions are fraud.",
       "opciones": [
-        "Sí, 99% es excelente",
-        "No alcanza para saberlo"
+        "Yes, 99% is excellent",
+        "Can't tell from that"
       ]
     },
     {
-      "titulo": "B. No alcanza para saberlo",
-      "texto": "Un modelo que siempre responde \"no es fraude\" también acierta el 99%.\n\nY no detecta ninguno. Con clases desbalanceadas, mirá precision y recall."
+      "titulo": "B. You can't tell from that",
+      "texto": "A model that always answers \"not fraud\" also gets 99%.\n\nAnd it catches none. With imbalanced classes, look at precision and recall."
     }
   ]
 }

@@ -6,79 +6,79 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Qué cambia la temperatura de un LLM"
+      "titulo": "What LLM temperature actually does"
     },
     {
-      "titulo": "El modelo puntúa cada opción",
-      "texto": "Para seguir \"El cielo está…\" le asigna un puntaje a cada token posible.\n\nDespués convierte esos puntajes en probabilidades y sortea uno."
+      "titulo": "The model scores every option",
+      "texto": "To continue \"The sky is…\" it gives each possible token a score.\n\nThen it turns those scores into probabilities and samples one."
     },
     {
-      "titulo": "Temperatura 1",
+      "titulo": "Temperature 1",
       "filas": [
         {
-          "nombre": "azul",
+          "nombre": "blue",
           "valor": 0.665,
-          "texto": "66,5%"
+          "texto": "66.5%"
         },
         {
-          "nombre": "gris",
+          "nombre": "gray",
           "valor": 0.245,
-          "texto": "24,5%"
+          "texto": "24.5%"
         },
         {
-          "nombre": "verde",
+          "nombre": "green",
           "valor": 0.09,
-          "texto": "9,0%"
+          "texto": "9.0%"
         }
       ],
-      "texto": "Las probabilidades salen tal cual de los puntajes. Ejemplo con puntajes 3, 2 y 1."
+      "texto": "Probabilities come straight from the scores. Example with scores 3, 2 and 1."
     },
     {
-      "titulo": "Temperatura 0,2",
+      "titulo": "Temperature 0.2",
       "filas": [
         {
-          "nombre": "azul",
+          "nombre": "blue",
           "valor": 0.993,
-          "texto": "99,3%"
+          "texto": "99.3%"
         },
         {
-          "nombre": "gris",
+          "nombre": "gray",
           "valor": 0.007,
-          "texto": "0,7%"
+          "texto": "0.7%"
         },
         {
-          "nombre": "verde",
+          "nombre": "green",
           "valor": 0.00005,
-          "texto": "0,0%"
+          "texto": "0.0%"
         }
       ],
-      "texto": "Gana casi siempre el favorito. Sirve para extraer datos o clasificar."
+      "texto": "The favorite almost always wins. Good for extracting data or classifying."
     },
     {
-      "titulo": "Temperatura 2",
+      "titulo": "Temperature 2",
       "filas": [
         {
-          "nombre": "azul",
+          "nombre": "blue",
           "valor": 0.506,
-          "texto": "50,6%"
+          "texto": "50.6%"
         },
         {
-          "nombre": "gris",
+          "nombre": "gray",
           "valor": 0.307,
-          "texto": "30,7%"
+          "texto": "30.7%"
         },
         {
-          "nombre": "verde",
+          "nombre": "green",
           "valor": 0.186,
-          "texto": "18,6%"
+          "texto": "18.6%"
         }
       ],
-      "texto": "Se reparte más. Hay variedad, y también más respuestas raras."
+      "texto": "The odds spread out. More variety, and more odd answers too."
     },
     {
-      "titulo": "Bajarla no lo hace más veraz",
-      "texto": "Solo lo hace más predecible.\n\nSi el token favorito es incorrecto, con temperatura baja lo vas a ver siempre."
+      "titulo": "Lower doesn't mean more truthful",
+      "texto": "It only means more predictable.\n\nIf the favorite token is wrong, a low temperature will give you that mistake nearly every time."
     }
   ],
-  "texto": "La temperatura divide los puntajes del modelo antes de convertirlos en probabilidades. Baja: casi siempre gana el favorito. Alta: se reparte entre más opciones.\n\nLo que no hace es volver más verdadera la respuesta.\n\nLos números son un ejemplo simplificado con tres tokens y puntajes 3, 2 y 1.\n\n#llm #inteligenciaartificial #ia #machinelearning #datascience"
+  "texto": "Temperature divides the model's scores before they become probabilities. Low: the favorite almost always wins. High: the odds spread across more options.\n\nWhat it doesn't do is make the answer more true.\n\nThe numbers are a simplified example with three tokens scored 3, 2 and 1.\n\n#llm #ai #artificialintelligence #machinelearning #datascience"
 }

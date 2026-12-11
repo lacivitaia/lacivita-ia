@@ -1,0 +1,29 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "ia",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "What makes an AI agent an agent"
+    },
+    {
+      "titulo": "An LLM on its own writes text",
+      "texto": "Ask it for today's weather and it can't look it up. It can only write an answer."
+    },
+    {
+      "titulo": "Give it tools",
+      "texto": "A tool is a function your code exposes: search, read a file, call an API.\n\nThe model asks for it by name. Your code runs it and returns the result."
+    },
+    {
+      "titulo": "Then put it in a loop",
+      "texto": "1. The model picks a tool\n2. Your code runs it\n3. The model reads the result\n4. Repeat until it is done"
+    },
+    {
+      "titulo": "Set limits before you run it",
+      "texto": "A maximum number of steps.\nOnly the tools it needs.\nHuman approval for anything hard to undo."
+    }
+  ],
+  "texto": "A simple way to think about an AI agent: an LLM, some tools, and a loop.\n\nThe model decides what to call, your code runs it, and the result goes back to the model until the task is done.\n\nWhat would you automate first?\n\n#aiagents #llm #ai #artificialintelligence #programming"
+}

@@ -7,27 +7,27 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "En C++, -1 puede ser mayor que 3"
+      "titulo": "In C++, -1 can be greater than 3"
     },
     {
-      "titulo": "La comparación que falla",
-      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < v.size())\n    cout << \"menor\";\nelse\n    cout << \"mayor o igual\";",
-      "salida": "mayor o igual"
+      "titulo": "The broken comparison",
+      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < v.size())\n    cout << \"less\";\nelse\n    cout << \"greater or equal\";",
+      "salida": "greater or equal"
     },
     {
-      "titulo": "size() no tiene signo",
-      "texto": "Al comparar un `int` con un `size_t`, C++ convierte el `int` a sin signo.\n\nEn 64 bits, -1 pasa a ser 18446744073709551615."
+      "titulo": "size() is unsigned",
+      "texto": "When you compare an `int` with a `size_t`, C++ converts the `int` to unsigned.\n\nOn 64-bit, -1 becomes 18446744073709551615."
     },
     {
-      "titulo": "Desde C++20: ssize()",
-      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < ssize(v))\n    cout << \"menor\";",
-      "salida": "menor",
-      "texto": "`std::ssize` devuelve el tamaño con signo."
+      "titulo": "Since C++20: ssize()",
+      "codigo": "vector<int> v = {10, 20, 30};\nint i = -1;\n\nif (i < ssize(v))\n    cout << \"less\";",
+      "salida": "less",
+      "texto": "`std::ssize` returns a signed size."
     },
     {
-      "titulo": "Que te avise el compilador",
-      "texto": "Compilá con `-Wall -Wextra`.\n\nGCC marca esta comparación con el aviso `-Wsign-compare`."
+      "titulo": "Let the compiler warn you",
+      "texto": "Compile with `-Wall -Wextra`.\n\nGCC flags this comparison with the `-Wsign-compare` warning."
     }
   ],
-  "texto": "Comparar un int con v.size() mezcla un número con signo y uno sin signo. C++ convierte el -1 a sin signo y termina siendo enorme.\n\nDos formas de evitarlo: std::ssize (C++20) y compilar siempre con -Wall -Wextra.\n\nGuardalo para cuando un if no tenga sentido.\n\n#cpp #cplusplus #programacion #clang #coding"
+  "texto": "Comparing an int with v.size() mixes signed and unsigned. C++ converts -1 to unsigned and it ends up huge.\n\nTwo ways to avoid it: std::ssize (C++20), and always compiling with -Wall -Wextra.\n\nSave it for the day an if makes no sense.\n\n#cpp #cplusplus #programming #coding #softwareengineering"
 }

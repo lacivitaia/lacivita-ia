@@ -7,27 +7,27 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Tu función recuerda cosas que no debería"
+      "titulo": "Your function remembers things it shouldn't"
     },
     {
-      "titulo": "¿Qué imprime?",
-      "codigo": "def agregar(x, lista=[]):\n    lista.append(x)\n    return lista\n\nprint(agregar(1))\nprint(agregar(2))",
+      "titulo": "What does it print?",
+      "codigo": "def add(x, items=[]):\n    items.append(x)\n    return items\n\nprint(add(1))\nprint(add(2))",
       "salida": "[1]\n[1, 2]",
-      "texto": "La segunda llamada no empieza con una lista vacía."
+      "texto": "The second call doesn't start with an empty list."
     },
     {
-      "titulo": "El valor por defecto se crea una sola vez",
-      "texto": "Python evalúa `lista=[]` cuando define la función, no en cada llamada.\n\nTodas las llamadas que no pasan una lista comparten la misma."
+      "titulo": "The default is created only once",
+      "texto": "Python evaluates `items=[]` when it defines the function, not on every call.\n\nEvery call that passes no list shares the same one."
     },
     {
-      "titulo": "La solución: None",
-      "codigo": "def agregar(x, lista=None):\n    if lista is None:\n        lista = []\n    lista.append(x)\n    return lista\n\nprint(agregar(1))\nprint(agregar(2))",
+      "titulo": "The fix: None",
+      "codigo": "def add(x, items=None):\n    if items is None:\n        items = []\n    items.append(x)\n    return items\n\nprint(add(1))\nprint(add(2))",
       "salida": "[1]\n[2]"
     },
     {
-      "titulo": "Pasa con todo lo mutable",
-      "texto": "Listas, diccionarios, sets y objetos propios.\n\nNúmeros, strings y `None` son seguros porque no se pueden modificar."
+      "titulo": "True for anything mutable",
+      "texto": "Lists, dicts, sets and your own objects.\n\nNumbers, strings and `None` are safe because they can't be modified."
     }
   ],
-  "texto": "En Python, los valores por defecto se evalúan una sola vez: cuando se define la función. Si ese valor es una lista o un diccionario, todas las llamadas comparten el mismo objeto.\n\nLa solución es usar None y crear la lista adentro.\n\n¿Te pasó alguna vez? Contame en los comentarios.\n\n#python #programacion #desarrollo #aprenderaprogramar #coding"
+  "texto": "Python evaluates default values once, when the function is defined. If that default is a list or a dict, every call shares the same object.\n\nUse None and create the list inside.\n\nHas this one caught you? Tell me in the comments.\n\n#python #programming #coding #learntocode #softwaredevelopment"
 }

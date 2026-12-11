@@ -7,28 +7,28 @@
   "laminas": [
     {
       "tipo": "portada",
-      "titulo": "Errores de código que parecen imposibles"
+      "titulo": "Bugs that look impossible"
     },
     {
-      "titulo": "Como este",
+      "titulo": "Like this one",
       "codigo": "a = [[0] * 2] * 2\na[0][0] = 1\nprint(a)",
       "salida": "[[1, 0], [1, 0]]",
-      "texto": "Cambiaste una fila y cambiaron las dos."
+      "texto": "You changed one row and both changed."
     },
     {
-      "titulo": "Y por qué pasan",
+      "titulo": "And why they happen",
       "codigo": "a = [[0] * 2 for _ in range(2)]\na[0][0] = 1\nprint(a)",
       "salida": "[[1, 0], [0, 0]]",
-      "texto": "`[fila] * 2` repite la misma lista. Con `for` se crea una nueva por fila."
+      "texto": "`[row] * 2` repeats the same list. The `for` creates a new one per row."
     },
     {
-      "titulo": "Un color por tema",
-      "texto": "Amarillo: Python\nNaranja: Java\nAzul: C y C++\nCeleste: SQL y datos\nVerde: machine learning\nRosa: LLMs"
+      "titulo": "One color per topic",
+      "texto": "Yellow: Python\nOrange: Java\nBlue: C and C++\nCyan: SQL and data\nGreen: machine learning\nPink: LLMs, RAG and prompts\nPurple: AI and agents"
     },
     {
-      "titulo": "Todo se puede correr",
-      "texto": "Los ejemplos con resultado se ejecutan antes de publicarse.\n\nSi encontrás un error, avisame en los comentarios."
+      "titulo": "Run it yourself",
+      "texto": "Every example with an output was executed before posting.\n\nFound a mistake? Tell me in the comments."
     }
   ],
-  "texto": "Acá vas a encontrar errores de código que parecen imposibles, explicados con ejemplos cortos que podés correr.\n\nPython, Java, C/C++, SQL, machine learning y LLMs, en español.\n\n¿Qué tema querés ver primero?\n\n#programacion #python #inteligenciaartificial #datascience #coding"
+  "texto": "Bugs that look impossible, explained with short examples you can run.\n\nPython, Java, C/C++, SQL, machine learning, LLMs, RAG and AI agents.\n\nWhat do you want to see first?\n\n#programming #python #artificialintelligence #datascience #coding"
 }

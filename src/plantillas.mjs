@@ -48,7 +48,7 @@ body{width:${w}px;height:${h}px;background:${TEMAS[tema].color};color:${TINTA};f
 .centro{flex:1;display:flex;flex-direction:column;justify-content:center;gap:48px;min-height:0}
 h1{font-weight:700;font-stretch:75%;line-height:.98;letter-spacing:-.015em;text-wrap:balance}
 p{font-size:46px;line-height:1.32;text-wrap:pretty}
-h1 code,p code,li code{font-family:'Cascadia Code',monospace;font-size:.84em;background:rgba(18,18,18,.12);padding:0 .18em;border-radius:8px;font-stretch:100%;letter-spacing:-.03em}
+h1 code,p code,li code{font-family:'Cascadia Code',monospace;font-size:.84em;background:rgba(18,18,18,.12);padding:0 .18em;border-radius:8px;font-stretch:100%;letter-spacing:-.03em;white-space:nowrap}
 .codigo{background:${TINTA};color:${BLANCO};border-radius:20px;padding:44px 42px;font-family:'Cascadia Code',monospace;line-height:1.5;font-variant-ligatures:none}
 .codigo pre{font:inherit;white-space:pre}.codigo b,.codigo i{font-weight:400;font-style:normal}
 .com{color:#9A9A9A}.kw{color:${TEMAS[tema].color}}.str{color:#B8F2A0}.num{color:#FFC48A}
@@ -67,7 +67,7 @@ export function pagina(pieza, i) {
   const l = pieza.laminas, tam = FORMATOS[pieza.formato], s = l[i];
   return `<!doctype html><meta charset="utf-8"><style>${css(pieza.tema, tam, pieza.formato)}</style><div class="marco">${
     tira(pieza.tema, l.length > 1 ? `${i + 1}/${l.length}` : '')}<div class="centro">${cuerpo(s, pieza.lenguaje)}</div>${
-    pie(USUARIO, l.length > 1 && i < l.length - 1 ? (pieza.formato === 'historia' ? 'Tocá para ver la respuesta' : 'Deslizá') : '')}</div>`;
+    pie(USUARIO, l.length > 1 && i < l.length - 1 ? (pieza.formato === 'historia' ? 'Tap for the answer' : 'Swipe') : '')}</div>`;
 }
 
 export function paginaReel(pieza) {

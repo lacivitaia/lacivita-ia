@@ -7,32 +7,32 @@
   "escenas": [
     {
       "tipo": "portada",
-      "titulo": "0.1 + 0.2 no da 0.3",
+      "titulo": "0.1 + 0.2 is not 0.3",
       "segundos": 2.5
     },
     {
-      "titulo": "Probalo",
+      "titulo": "Try it",
       "codigo": "print(0.1 + 0.2)\nprint(0.1 + 0.2 == 0.3)",
       "salida": "0.30000000000000004\nFalse",
       "segundos": 5.5
     },
     {
-      "titulo": "En binario, 0.1 no termina nunca",
-      "texto": "Como 1/3 en decimal. La computadora guarda el valor más cercano que puede.",
+      "titulo": "In binary, 0.1 never ends",
+      "texto": "Like 1/3 in decimal. The computer stores the closest value it can.",
       "segundos": 5
     },
     {
-      "titulo": "Compará con tolerancia",
+      "titulo": "Compare with a tolerance",
       "codigo": "import math\n\nprint(math.isclose(0.1 + 0.2, 0.3))",
       "salida": "True",
       "segundos": 5
     },
     {
-      "titulo": "Para plata, usá Decimal",
+      "titulo": "For money, use Decimal",
       "codigo": "from decimal import Decimal\n\na = Decimal(\"0.1\")\nb = Decimal(\"0.2\")\nprint(a + b)",
       "salida": "0.3",
       "segundos": 6
     }
   ],
-  "texto": "No es un error de Python: pasa en casi todos los lenguajes que usan punto flotante binario.\n\nPara comparar, math.isclose. Para dinero, Decimal creado desde strings.\n\n#python #programacion #datascience #coding #aprenderaprogramar"
+  "texto": "This isn't a Python bug: it happens in almost every language that uses binary floating point.\n\nTo compare, math.isclose. For money, Decimal created from strings.\n\n#python #programming #coding #learntocode #datascience"
 }

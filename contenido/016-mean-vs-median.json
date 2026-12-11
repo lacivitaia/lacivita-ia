@@ -1,0 +1,28 @@
+{
+  "estado": "borrador",
+  "publicar": null,
+  "formato": "post",
+  "tema": "data",
+  "lenguaje": "python",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "titulo": "The average salary nobody earns"
+    },
+    {
+      "titulo": "Five people, one boss",
+      "codigo": "from statistics import mean, median\n\npay = [900, 950, 1000, 1050, 9000]\nprint(mean(pay))\nprint(median(pay))",
+      "salida": "2580\n1000",
+      "texto": "Four out of five earn less than half the average."
+    },
+    {
+      "titulo": "One value pulls the mean",
+      "texto": "The mean adds everything up, so one extreme value drags it.\n\nThe median is the middle value once you sort them."
+    },
+    {
+      "titulo": "Show both",
+      "texto": "If mean and median are far apart, your data is probably skewed or has outliers.\n\nPlot it before you report a single number."
+    }
+  ],
+  "texto": "Salaries, house prices, response times: a few huge values can move the mean a lot and barely touch the median.\n\nThe numbers are a made-up example.\n\nWhich one does your team report?\n\n#statistics #datascience #data #python #dataanalytics"
+}
