@@ -11,6 +11,7 @@
     💻 Java | Python | C/C++ | SQL
     🤖 LLMs | Machine Learning | AI Agents | RAG
     📊 Data Science | Data Engineering | Analytics
+    ☁️ Cloud | AWS | Azure
 
 **Categoría:** Educación · **Tipo de cuenta:** Creador o Empresa
 
