@@ -1,6 +1,6 @@
 {
-  "estado": "borrador",
-  "publicar": null,
+  "estado": "aprobado",
+  "publicar": "2026-12-20T22:00:00.000Z",
   "formato": "post",
   "tema": "python",
   "lenguaje": "python",
