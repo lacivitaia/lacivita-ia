@@ -13,5 +13,5 @@ Leé `README.md` y dos o tres archivos de `contenido/` antes de crear piezas nue
 - Todo lo público va en inglés: láminas, reels, textos, hashtags y nombres de variables. Inglés simple, una idea por pieza, título que plantee algo concreto. Sin emojis, sin exageraciones, sin "did you know?".
 - No inventes datos, noticias, benchmarks ni fuentes. Si una afirmación no se puede ejecutar o comprobar en documentación oficial, no va. Los ejemplos con números inventados se aclaran como ejemplo.
 - No menciones en las piezas ni en los textos que el contenido se hace con IA. Tampoco afirmes lo contrario.
-- Temas: Java, Python, C/C++, SQL; LLMs, machine learning, agentes de IA, RAG, prompts; data, estadística, visualización. Los agentes usan el tema `ia`; RAG y prompts, `llm`; SQL, estadística y visualización, `data`.
+- Temas: Java, Python, C/C++, SQL; LLMs, machine learning, agentes de IA, RAG, prompts; data science, data engineering, analytics, estadística y visualización. Los agentes usan el tema `ia`; RAG y prompts, `llm`; SQL y todo lo de datos, `data`.
 - No repitas ideas ya publicadas.
