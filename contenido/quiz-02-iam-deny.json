@@ -17,5 +17,10 @@
       "titulo": "A. Denied",
       "texto": "In AWS IAM, an explicit deny always beats an allow, no matter how many policies allow it."
     }
+  ],
+  "publicado": "2026-12-12T15:05:16.171Z",
+  "ids": [
+    "18144797437539349",
+    "18104423465093078"
   ]
 }
