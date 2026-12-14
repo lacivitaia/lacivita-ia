@@ -15,6 +15,22 @@ const PAUSA = Number(process.env.IG_PAUSA_MS || 15000), MAX_POR_VEZ = Number(pro
 const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 const todas = leerPiezas();
+// Si una pieza lleva más de 2 horas atrasada (Instagram caído, acceso bloqueado), esa y las siguientes del mismo formato
+// se corren los días que hagan falta. Así no sale todo junto cuando vuelve, y cada una mantiene su horario.
+const DIA = 864e5, TOLERANCIA = 2 * 36e5;
+if (!prueba && !process.env.PROBAR) for (const formato of ['post', 'reel']) {
+  const cola = todas.filter(p => p.serie !== 'quiz' && p.formato === formato && p.estado === 'aprobado' && !Number.isNaN(Date.parse(p.publicar)))
+    .sort((a, b) => Date.parse(a.publicar) - Date.parse(b.publicar));
+  const atraso = cola.length ? Date.now() - TOLERANCIA - Date.parse(cola[0].publicar) : 0;
+  if (atraso <= 0) continue;
+  const dias = Math.ceil(atraso / DIA);
+  for (const p of cola) {
+    p.publicar = new Date(Date.parse(p.publicar) + dias * DIA).toISOString();
+    const f = `contenido/${p.id}.json`;
+    writeFileSync(f, JSON.stringify({ ...JSON.parse(readFileSync(f, 'utf8')), publicar: p.publicar }, null, 2) + '\n');
+  }
+  console.log(`Atraso: ${cola.length} piezas (${formato}) corridas ${dias} día(s). La próxima sale el ${cola[0].publicar}`);
+}
 for (const p of todas) if (p.estado === 'publicando') console.error(`REVISAR ${p.id}: quedó a medias. Mirá en Instagram si salió y poné "publicado" o "aprobado".`);
 for (const p of todas) if (p.serie !== 'quiz' && p.estado === 'aprobado' && Number.isNaN(Date.parse(p.publicar))) console.error(`REVISAR ${p.id}: aprobada pero sin fecha válida en "publicar".`);
 const probar = process.env.PROBAR;

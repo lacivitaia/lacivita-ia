@@ -12,6 +12,14 @@ Leer antes de tocar `src/publicar.mjs`, el workflow de GitHub o el peso de los a
   - `npm run verificar` falla si un archivo pesa más de 15 MB (salen hasta dos piezas y un quiz por corrida).
   - Después de cambiar cómo se publica o el peso de los videos, probar en GitHub sin publicar: `gh workflow run publicar.yml -f probar=048`. Comprueba todos los archivos de esa pieza.
 
+## Meta bloqueó el acceso de la app (12/12/2026)
+
+- **Qué pasó:** el 11/12 a las 22:44 UTC Instagram respondió "Application request limit reached" en medio del post 048. El post salió, pero quedó en `publicando`. Desde el 12/12 a las 22 UTC todas las llamadas devuelven "API access blocked" (código 200, subcódigo 5258005), así que no salió nada más. Ese día se habían hecho varias pruebas que creaban contenedores en Instagram sin publicarlos, y pueden haber sumado al límite.
+- **Cómo quedó:** si una pieza lleva más de 2 horas atrasada, `publicar.mjs` corre esa y las siguientes del mismo formato los días que hagan falta. Así no sale todo junto cuando vuelve el acceso.
+- **Para que no se repita:**
+  - Usar la prueba `probar` (que crea contenedores en Instagram) solo cuando haga falta y con una o dos piezas, no con varias seguidas.
+  - Si las corridas fallan, revisar el panel de la app en developers.facebook.com antes de reintentar.
+
 ## GitHub se saltea corridas programadas (11/12/2026)
 
 - **Qué pasó:** con un intento por hora, la tarea corría cada dos horas y las piezas podían salir muy tarde.
